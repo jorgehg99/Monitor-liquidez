@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T08:56:52+00:00",
+ "generated": "2026-12-01T11:10:58+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
@@ -12,13 +12,13 @@
   "BCE tipos oficiales: ok (+45)",
   "BCE curva AAA: ok (+30)",
   "BCE tipos bancarios y depósitos: ok (+30)",
-  "Eurostat: ok (+208)",
+  "Eurostat: ok (+217)",
   "Banco de Portugal: ok (+56)",
   "  BdE loan_rate_nfc_es: columna 11 «dn_1ti2t0144 2806196 be_19_3.11 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. crédito total porcentaje mensual _ _»",
   "  BdE dep_rate_nfc_es: columna 8 «dn_1ti2t0029 989252 be_19_7.8 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. depósitos a plazo. tipo medio ponderado porcentaje me»",
   "  BdE dep_rate_hh_es: columna 2 «dn_1ti2t0024 989250 be_19_7.2 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. hogares e isflsh. depósitos a plazo. tipo medio ponderado »",
   "Banco de España: ok (+42)",
-  "Bank of England: ok (+25)"
+  "Bank of England: ok (+27)"
  ],
  "series": {
   "boe_bank_rate": {
@@ -75,6 +75,10 @@
     },
     {
      "date": "2026-11-27",
+     "value": 4.0
+    },
+    {
+     "date": "2026-11-30",
      "value": 4.0
     }
    ]
@@ -234,6 +238,10 @@
     {
      "date": "2026-10",
      "value": 2.3
+    },
+    {
+     "date": "2026-11",
+     "value": 2.3
     }
    ]
   },
@@ -304,6 +312,10 @@
     {
      "date": "2026-10",
      "value": 2.6
+    },
+    {
+     "date": "2026-11",
+     "value": 2.4
     }
    ]
   },
@@ -374,6 +386,10 @@
     {
      "date": "2026-10",
      "value": 1.9
+    },
+    {
+     "date": "2026-11",
+     "value": 1.7
     }
    ]
   },
@@ -443,6 +459,10 @@
     },
     {
      "date": "2026-10",
+     "value": 3.0
+    },
+    {
+     "date": "2026-11",
      "value": 3.0
     }
    ]
@@ -514,6 +534,10 @@
     {
      "date": "2026-10",
      "value": 3.1
+    },
+    {
+     "date": "2026-11",
+     "value": 2.5
     }
    ]
   },
@@ -654,6 +678,10 @@
     {
      "date": "2026-10",
      "value": 4.0
+    },
+    {
+     "date": "2026-11",
+     "value": 3.7
     }
    ]
   },
@@ -724,6 +752,10 @@
     {
      "date": "2026-10",
      "value": 3.7
+    },
+    {
+     "date": "2026-11",
+     "value": 3.2
     }
    ]
   },
@@ -794,6 +826,10 @@
     {
      "date": "2026-10",
      "value": 3.3
+    },
+    {
+     "date": "2026-11",
+     "value": 3.0
     }
    ]
   },
@@ -864,6 +900,10 @@
     {
      "date": "2026-10",
      "value": 3.9
+    },
+    {
+     "date": "2026-11",
+     "value": 3.4
     }
    ]
   },
@@ -3234,6 +3274,10 @@
     {
      "date": "2026-11-26",
      "value": 3.9857
+    },
+    {
+     "date": "2026-11-27",
+     "value": 3.9859
     }
    ]
   },
@@ -3704,10 +3748,6 @@
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
    "obs": [
     {
-     "date": "2026-11-09",
-     "value": 3.272
-    },
-    {
      "date": "2026-11-10",
      "value": 3.331
     },
@@ -3762,6 +3802,10 @@
     {
      "date": "2026-11-27",
      "value": 3.305
+    },
+    {
+     "date": "2026-11-30",
+     "value": 3.309
     }
    ]
   },
@@ -3811,10 +3855,6 @@
    "source": "BCE, curva de bonos AAA de la zona euro (rendimiento cupón cero)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
    "obs": [
-    {
-     "date": "2026-11-09",
-     "value": 2.939
-    },
     {
      "date": "2026-11-10",
      "value": 3.019
@@ -3870,6 +3910,10 @@
     {
      "date": "2026-11-27",
      "value": 3.016
+    },
+    {
+     "date": "2026-11-30",
+     "value": 3.025
     }
    ]
   },
