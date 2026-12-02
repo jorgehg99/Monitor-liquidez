@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:49:51+00:00",
+ "generated": "2026-12-02T10:47:48+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
@@ -12,13 +12,13 @@
   "BCE tipos oficiales: ok (+45)",
   "BCE curva AAA: ok (+30)",
   "BCE tipos bancarios y depósitos: ok (+30)",
-  "Eurostat: ok (+217)",
+  "Eurostat: ok (+218)",
   "Banco de Portugal: ok (+56)",
   "  BdE loan_rate_nfc_es: columna 11 «dn_1ti2t0144 2806196 be_19_3.11 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. crédito total porcentaje mensual _ _»",
   "  BdE dep_rate_nfc_es: columna 8 «dn_1ti2t0029 989252 be_19_7.8 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. depósitos a plazo. tipo medio ponderado porcentaje me»",
   "  BdE dep_rate_hh_es: columna 2 «dn_1ti2t0024 989250 be_19_7.2 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. hogares e isflsh. depósitos a plazo. tipo medio ponderado »",
   "Banco de España: ok (+42)",
-  "Bank of England: ok (+25)"
+  "Bank of England: ok (+27)"
  ],
  "series": {
   "boe_bank_rate": {
@@ -75,6 +75,10 @@
     },
     {
      "date": "2026-11-30",
+     "value": 4.0
+    },
+    {
+     "date": "2026-12-01",
      "value": 4.0
     }
    ]
@@ -978,10 +982,6 @@
    "source_url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be1907.csv",
    "obs": [
     {
-     "date": "2025-08",
-     "value": 1.625
-    },
-    {
      "date": "2025-09",
      "value": 1.659
     },
@@ -1031,7 +1031,11 @@
     },
     {
      "date": "2026-09",
-     "value": 2.256
+     "value": 2.265
+    },
+    {
+     "date": "2026-10",
+     "value": 2.353
     }
    ]
   },
@@ -1039,10 +1043,6 @@
    "source": "Banco de España (Boletín Estadístico, cap. 19)",
    "source_url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be1907.csv",
    "obs": [
-    {
-     "date": "2025-08",
-     "value": 1.828
-    },
     {
      "date": "2025-09",
      "value": 1.896
@@ -1093,7 +1093,11 @@
     },
     {
      "date": "2026-09",
-     "value": 2.447
+     "value": 2.458
+    },
+    {
+     "date": "2026-10",
+     "value": 2.326
     }
    ]
   },
@@ -1101,10 +1105,6 @@
    "source": "BCE MIR (depósitos a plazo nuevos de empresas, hasta 1 año)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.NL.B.L22.F.R.A.2240.EUR.N",
    "obs": [
-    {
-     "date": "2025-07",
-     "value": 1.82
-    },
     {
      "date": "2025-08",
      "value": 1.81
@@ -1160,6 +1160,10 @@
     {
      "date": "2026-09",
      "value": 2.4
+    },
+    {
+     "date": "2026-10",
+     "value": 2.48
     }
    ]
   },
@@ -1596,10 +1600,6 @@
    "source_url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT",
    "obs": [
     {
-     "date": "2026-11-10",
-     "value": 2.442
-    },
-    {
      "date": "2026-11-11",
      "value": 2.439
     },
@@ -1654,6 +1654,10 @@
     {
      "date": "2026-11-30",
      "value": 2.445
+    },
+    {
+     "date": "2026-12-01",
+     "value": 2.444
     }
    ]
   },
@@ -2134,10 +2138,6 @@
    "source_url": "https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be1903.csv",
    "obs": [
     {
-     "date": "2025-08",
-     "value": 3.243
-    },
-    {
      "date": "2025-09",
      "value": 3.192
     },
@@ -2188,6 +2188,10 @@
     {
      "date": "2026-09",
      "value": 3.698
+    },
+    {
+     "date": "2026-10",
+     "value": 3.831
     }
    ]
   },
@@ -2195,10 +2199,6 @@
    "source": "BCE MIR (préstamos nuevos a empresas, coste compuesto)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.NL.B.A2I.AM.R.A.2240.EUR.N",
    "obs": [
-    {
-     "date": "2025-07",
-     "value": 3.09
-    },
     {
      "date": "2025-08",
      "value": 3.06
@@ -2254,6 +2254,10 @@
     {
      "date": "2026-09",
      "value": 3.12
+    },
+    {
+     "date": "2026-10",
+     "value": 3.19
     }
    ]
   },
@@ -3270,6 +3274,10 @@
     {
      "date": "2026-11-27",
      "value": 3.9859
+    },
+    {
+     "date": "2026-11-30",
+     "value": 3.9855
     }
    ]
   },
@@ -3547,7 +3555,7 @@
     },
     {
      "date": "2025-08",
-     "value": 5.8
+     "value": 5.9
     },
     {
      "date": "2025-09",
@@ -3599,7 +3607,11 @@
     },
     {
      "date": "2026-09",
-     "value": 5.6
+     "value": 5.5
+    },
+    {
+     "date": "2026-10",
+     "value": 5.7
     }
    ]
   },
