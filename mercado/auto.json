@@ -1,36 +1,30 @@
 {
- "generated": "2026-12-07T19:05:24+00:00",
+ "generated": "2026-12-08T06:27:16+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
   "BCE €STR: ok (+15)",
-  "BCE divisas: ERROR HTTPError: HTTP Error 503: Service Temporarily Unavailable",
-  "BCE balance semanal: ERROR HTTPError: HTTP Error 503: Service Temporarily Unavailable",
+  "BCE divisas: ok (+75)",
+  "BCE balance semanal: ok (+45)",
   "FRED: ok (+204)",
   "FRED tipos oficiales de la Fed: ok (+15)",
   "IPC EE. UU.: ok (+32)",
   "BCE tipos oficiales: ok (+45)",
   "BCE curva AAA: ok (+30)",
-  "  BCE MIR/M.NL.B.A2I.AM.R.A.2240.EUR.N: ERROR HTTP Error 503: Service Temporarily Unavailable",
-  "  BCE MIR/M.NL.B.L22.F.R.A.2240.EUR.N: ERROR HTTP Error 503: Service Temporarily Unavailable",
-  "BCE tipos bancarios y depósitos: ok (+0)",
+  "BCE tipos bancarios y depósitos: ok (+30)",
   "Eurostat: ok (+218)",
   "Banco de Portugal: ok (+58)",
   "  BdE loan_rate_nfc_es: columna 11 «dn_1ti2t0144 2806196 be_19_3.11 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. crédito total porcentaje mensual _ _»",
   "  BdE dep_rate_nfc_es: columna 8 «dn_1ti2t0029 989252 be_19_7.8 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. depósitos a plazo. tipo medio ponderado porcentaje me»",
   "  BdE dep_rate_hh_es: columna 2 «dn_1ti2t0024 989250 be_19_7.2 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. hogares e isflsh. depósitos a plazo. tipo medio ponderado »",
   "Banco de España: ok (+42)",
-  "Bank of England: ok (+27)"
+  "Bank of England: ok (+25)"
  ],
  "series": {
   "boe_bank_rate": {
    "source": "Bank of England (base de datos)",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
-    {
-     "date": "2026-11-17",
-     "value": 4.0
-    },
     {
      "date": "2026-11-18",
      "value": 4.0
@@ -90,10 +84,6 @@
    "source_url": "https://fred.stlouisfed.org/series/T10YIE",
    "obs": [
     {
-     "date": "2026-11-23",
-     "value": 2.13
-    },
-    {
      "date": "2026-11-24",
      "value": 2.12
     },
@@ -124,6 +114,10 @@
     {
      "date": "2026-12-04",
      "value": 2.11
+    },
+    {
+     "date": "2026-12-07",
+     "value": 2.12
     }
    ]
   },
@@ -1103,6 +1097,72 @@
     }
    ]
   },
+  "dep_rate_nl": {
+   "source": "BCE MIR (depósitos a plazo nuevos de empresas, hasta 1 año)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.NL.B.L22.F.R.A.2240.EUR.N",
+   "obs": [
+    {
+     "date": "2025-08",
+     "value": 1.81
+    },
+    {
+     "date": "2025-09",
+     "value": 1.81
+    },
+    {
+     "date": "2025-10",
+     "value": 1.82
+    },
+    {
+     "date": "2025-11",
+     "value": 1.84
+    },
+    {
+     "date": "2025-12",
+     "value": 1.83
+    },
+    {
+     "date": "2026-01",
+     "value": 1.87
+    },
+    {
+     "date": "2026-02",
+     "value": 1.87
+    },
+    {
+     "date": "2026-03",
+     "value": 1.94
+    },
+    {
+     "date": "2026-04",
+     "value": 1.97
+    },
+    {
+     "date": "2026-05",
+     "value": 2.0
+    },
+    {
+     "date": "2026-06",
+     "value": 2.19
+    },
+    {
+     "date": "2026-07",
+     "value": 2.21
+    },
+    {
+     "date": "2026-08",
+     "value": 2.25
+    },
+    {
+     "date": "2026-09",
+     "value": 2.4
+    },
+    {
+     "date": "2026-10",
+     "value": 2.48
+    }
+   ]
+  },
   "dep_rate_pt": {
    "source": "Banco de Portugal (BPstat)",
    "source_url": "https://bpstat.bportugal.pt/data/v1/domains/21/datasets/ec7b2a0f066656833f1013b3a2f9f189?lang=EN&series_ids=12519736",
@@ -1222,6 +1282,72 @@
     {
      "date": "2026-10",
      "value": 2.15
+    }
+   ]
+  },
+  "dfr_recourse_ecb": {
+   "source": "BCE, estado financiero semanal (ECB Data Portal)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/ILM",
+   "obs": [
+    {
+     "date": "2026-08-21",
+     "value": 2003.004
+    },
+    {
+     "date": "2026-08-28",
+     "value": 2005.87
+    },
+    {
+     "date": "2026-09-04",
+     "value": 2005.194
+    },
+    {
+     "date": "2026-09-11",
+     "value": 1962.749
+    },
+    {
+     "date": "2026-09-18",
+     "value": 1955.874
+    },
+    {
+     "date": "2026-09-25",
+     "value": 1956.554
+    },
+    {
+     "date": "2026-10-02",
+     "value": 1959.733
+    },
+    {
+     "date": "2026-10-09",
+     "value": 1954.655
+    },
+    {
+     "date": "2026-10-16",
+     "value": 1962.19
+    },
+    {
+     "date": "2026-10-23",
+     "value": 1943.141
+    },
+    {
+     "date": "2026-10-30",
+     "value": 1899.463
+    },
+    {
+     "date": "2026-11-06",
+     "value": 1897.04
+    },
+    {
+     "date": "2026-11-13",
+     "value": 1915.012
+    },
+    {
+     "date": "2026-11-20",
+     "value": 1921.568
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1851.609
     }
    ]
   },
@@ -1535,6 +1661,72 @@
     }
    ]
   },
+  "eurusd": {
+   "source": "BCE, tipos de referencia",
+   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "obs": [
+    {
+     "date": "2026-11-17",
+     "value": 1.0989
+    },
+    {
+     "date": "2026-11-18",
+     "value": 1.0968
+    },
+    {
+     "date": "2026-11-19",
+     "value": 1.0992
+    },
+    {
+     "date": "2026-11-20",
+     "value": 1.099
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1.0939
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1.0963
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1.0935
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1.0975
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1.0957
+    },
+    {
+     "date": "2026-11-30",
+     "value": 1.0894
+    },
+    {
+     "date": "2026-12-01",
+     "value": 1.0907
+    },
+    {
+     "date": "2026-12-02",
+     "value": 1.0856
+    },
+    {
+     "date": "2026-12-03",
+     "value": 1.0827
+    },
+    {
+     "date": "2026-12-04",
+     "value": 1.0801
+    },
+    {
+     "date": "2026-12-07",
+     "value": 1.0865
+    }
+   ]
+  },
   "fed_assets": {
    "source": "FRED (WALCL)",
    "source_url": "https://fred.stlouisfed.org/series/WALCL",
@@ -1630,6 +1822,138 @@
     {
      "date": "2026-12-07",
      "value": 4.0
+    }
+   ]
+  },
+  "gbpeur": {
+   "source": "BCE, tipos de referencia (inverso de EUR/GBP)",
+   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "obs": [
+    {
+     "date": "2026-11-17",
+     "value": 1.2004
+    },
+    {
+     "date": "2026-11-18",
+     "value": 1.2006
+    },
+    {
+     "date": "2026-11-19",
+     "value": 1.1964
+    },
+    {
+     "date": "2026-11-20",
+     "value": 1.1942
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1.1951
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1.1947
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1.1943
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1.194
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1.1975
+    },
+    {
+     "date": "2026-11-30",
+     "value": 1.1977
+    },
+    {
+     "date": "2026-12-01",
+     "value": 1.197
+    },
+    {
+     "date": "2026-12-02",
+     "value": 1.1993
+    },
+    {
+     "date": "2026-12-03",
+     "value": 1.199
+    },
+    {
+     "date": "2026-12-04",
+     "value": 1.1989
+    },
+    {
+     "date": "2026-12-07",
+     "value": 1.1952
+    }
+   ]
+  },
+  "gbpusd": {
+   "source": "BCE, tipos de referencia (cruce EUR/USD ÷ EUR/GBP)",
+   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "obs": [
+    {
+     "date": "2026-11-17",
+     "value": 1.3191
+    },
+    {
+     "date": "2026-11-18",
+     "value": 1.3168
+    },
+    {
+     "date": "2026-11-19",
+     "value": 1.3151
+    },
+    {
+     "date": "2026-11-20",
+     "value": 1.3125
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1.3074
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1.3098
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1.306
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1.3104
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1.3122
+    },
+    {
+     "date": "2026-11-30",
+     "value": 1.3048
+    },
+    {
+     "date": "2026-12-01",
+     "value": 1.3056
+    },
+    {
+     "date": "2026-12-02",
+     "value": 1.3019
+    },
+    {
+     "date": "2026-12-03",
+     "value": 1.2982
+    },
+    {
+     "date": "2026-12-04",
+     "value": 1.2949
+    },
+    {
+     "date": "2026-12-07",
+     "value": 1.2986
     }
    ]
   },
@@ -1788,10 +2112,6 @@
    "source_url": "https://fred.stlouisfed.org/series/IORB",
    "obs": [
     {
-     "date": "2026-12-03",
-     "value": 3.9
-    },
-    {
      "date": "2026-12-04",
      "value": 3.9
     },
@@ -1805,6 +2125,10 @@
     },
     {
      "date": "2026-12-07",
+     "value": 3.9
+    },
+    {
+     "date": "2026-12-08",
      "value": 3.9
     }
    ]
@@ -1868,6 +2192,72 @@
     {
      "date": "2026-10",
      "value": 3.831
+    }
+   ]
+  },
+  "loan_rate_nfc_nl": {
+   "source": "BCE MIR (préstamos nuevos a empresas, coste compuesto)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.NL.B.A2I.AM.R.A.2240.EUR.N",
+   "obs": [
+    {
+     "date": "2025-08",
+     "value": 3.06
+    },
+    {
+     "date": "2025-09",
+     "value": 3.01
+    },
+    {
+     "date": "2025-10",
+     "value": 2.97
+    },
+    {
+     "date": "2025-11",
+     "value": 2.92
+    },
+    {
+     "date": "2025-12",
+     "value": 3.11
+    },
+    {
+     "date": "2026-01",
+     "value": 3.11
+    },
+    {
+     "date": "2026-02",
+     "value": 3.17
+    },
+    {
+     "date": "2026-03",
+     "value": 3.06
+    },
+    {
+     "date": "2026-04",
+     "value": 3.04
+    },
+    {
+     "date": "2026-05",
+     "value": 3.17
+    },
+    {
+     "date": "2026-06",
+     "value": 3.29
+    },
+    {
+     "date": "2026-07",
+     "value": 3.04
+    },
+    {
+     "date": "2026-08",
+     "value": 2.97
+    },
+    {
+     "date": "2026-09",
+     "value": 3.12
+    },
+    {
+     "date": "2026-10",
+     "value": 3.19
     }
    ]
   },
@@ -1990,6 +2380,138 @@
     {
      "date": "2026-10",
      "value": 4.33
+    }
+   ]
+  },
+  "ltro_ecb": {
+   "source": "BCE, estado financiero semanal (ECB Data Portal)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/ILM",
+   "obs": [
+    {
+     "date": "2026-08-21",
+     "value": 14.23
+    },
+    {
+     "date": "2026-08-28",
+     "value": 14.305
+    },
+    {
+     "date": "2026-09-04",
+     "value": 14.305
+    },
+    {
+     "date": "2026-09-11",
+     "value": 14.305
+    },
+    {
+     "date": "2026-09-18",
+     "value": 14.305
+    },
+    {
+     "date": "2026-09-25",
+     "value": 14.305
+    },
+    {
+     "date": "2026-10-02",
+     "value": 16.192
+    },
+    {
+     "date": "2026-10-09",
+     "value": 16.192
+    },
+    {
+     "date": "2026-10-16",
+     "value": 16.192
+    },
+    {
+     "date": "2026-10-23",
+     "value": 16.192
+    },
+    {
+     "date": "2026-10-30",
+     "value": 21.524
+    },
+    {
+     "date": "2026-11-06",
+     "value": 21.524
+    },
+    {
+     "date": "2026-11-13",
+     "value": 21.524
+    },
+    {
+     "date": "2026-11-20",
+     "value": 21.524
+    },
+    {
+     "date": "2026-11-27",
+     "value": 29.17
+    }
+   ]
+  },
+  "mro_ecb": {
+   "source": "BCE, estado financiero semanal (ECB Data Portal)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/ILM",
+   "obs": [
+    {
+     "date": "2026-08-21",
+     "value": 16.709
+    },
+    {
+     "date": "2026-08-28",
+     "value": 18.005
+    },
+    {
+     "date": "2026-09-04",
+     "value": 13.866
+    },
+    {
+     "date": "2026-09-11",
+     "value": 12.241
+    },
+    {
+     "date": "2026-09-18",
+     "value": 14.892
+    },
+    {
+     "date": "2026-09-25",
+     "value": 14.557
+    },
+    {
+     "date": "2026-10-02",
+     "value": 21.905
+    },
+    {
+     "date": "2026-10-09",
+     "value": 18.084
+    },
+    {
+     "date": "2026-10-16",
+     "value": 18.51
+    },
+    {
+     "date": "2026-10-23",
+     "value": 19.253
+    },
+    {
+     "date": "2026-10-30",
+     "value": 27.048
+    },
+    {
+     "date": "2026-11-06",
+     "value": 16.839
+    },
+    {
+     "date": "2026-11-13",
+     "value": 16.002
+    },
+    {
+     "date": "2026-11-20",
+     "value": 20.66
+    },
+    {
+     "date": "2026-11-27",
+     "value": 28.115
     }
    ]
   },
@@ -2710,10 +3232,6 @@
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
     {
-     "date": "2026-11-17",
-     "value": 3.984
-    },
-    {
      "date": "2026-11-18",
      "value": 3.984
     },
@@ -2790,10 +3308,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DTB1YR",
    "obs": [
     {
-     "date": "2026-11-20",
-     "value": 4.3
-    },
-    {
      "date": "2026-11-23",
      "value": 4.35
     },
@@ -2824,6 +3338,10 @@
     {
      "date": "2026-12-03",
      "value": 4.49
+    },
+    {
+     "date": "2026-12-04",
+     "value": 4.45
     }
    ]
   },
@@ -2831,10 +3349,6 @@
    "source": "FRED (DTB3)",
    "source_url": "https://fred.stlouisfed.org/series/DTB3",
    "obs": [
-    {
-     "date": "2026-11-20",
-     "value": 4.13
-    },
     {
      "date": "2026-11-23",
      "value": 4.18
@@ -2866,6 +3380,10 @@
     {
      "date": "2026-12-03",
      "value": 4.22
+    },
+    {
+     "date": "2026-12-04",
+     "value": 4.23
     }
    ]
   },
@@ -2873,10 +3391,6 @@
    "source": "FRED (DTB6)",
    "source_url": "https://fred.stlouisfed.org/series/DTB6",
    "obs": [
-    {
-     "date": "2026-11-20",
-     "value": 4.26
-    },
     {
      "date": "2026-11-23",
      "value": 4.33
@@ -2908,6 +3422,10 @@
     {
      "date": "2026-12-03",
      "value": 4.37
+    },
+    {
+     "date": "2026-12-04",
+     "value": 4.36
     }
    ]
   },
@@ -3097,6 +3615,138 @@
     }
    ]
   },
+  "usdbrl": {
+   "source": "BCE, tipos de referencia (cruce EUR/BRL ÷ EUR/USD)",
+   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "obs": [
+    {
+     "date": "2026-11-17",
+     "value": 5.7821
+    },
+    {
+     "date": "2026-11-18",
+     "value": 5.8186
+    },
+    {
+     "date": "2026-11-19",
+     "value": 5.892
+    },
+    {
+     "date": "2026-11-20",
+     "value": 5.938
+    },
+    {
+     "date": "2026-11-23",
+     "value": 5.9979
+    },
+    {
+     "date": "2026-11-24",
+     "value": 5.8697
+    },
+    {
+     "date": "2026-11-25",
+     "value": 5.9013
+    },
+    {
+     "date": "2026-11-26",
+     "value": 5.7651
+    },
+    {
+     "date": "2026-11-27",
+     "value": 5.4984
+    },
+    {
+     "date": "2026-11-30",
+     "value": 5.5593
+    },
+    {
+     "date": "2026-12-01",
+     "value": 5.5566
+    },
+    {
+     "date": "2026-12-02",
+     "value": 5.5928
+    },
+    {
+     "date": "2026-12-03",
+     "value": 5.6228
+    },
+    {
+     "date": "2026-12-04",
+     "value": 5.7035
+    },
+    {
+     "date": "2026-12-07",
+     "value": 5.6878
+    }
+   ]
+  },
+  "usdmxn": {
+   "source": "BCE, tipos de referencia (cruce EUR/MXN ÷ EUR/USD)",
+   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "obs": [
+    {
+     "date": "2026-11-17",
+     "value": 18.4635
+    },
+    {
+     "date": "2026-11-18",
+     "value": 18.5757
+    },
+    {
+     "date": "2026-11-19",
+     "value": 18.9179
+    },
+    {
+     "date": "2026-11-20",
+     "value": 19.0671
+    },
+    {
+     "date": "2026-11-23",
+     "value": 19.2456
+    },
+    {
+     "date": "2026-11-24",
+     "value": 19.2683
+    },
+    {
+     "date": "2026-11-25",
+     "value": 19.7002
+    },
+    {
+     "date": "2026-11-26",
+     "value": 19.6713
+    },
+    {
+     "date": "2026-11-27",
+     "value": 19.5121
+    },
+    {
+     "date": "2026-11-30",
+     "value": 19.6986
+    },
+    {
+     "date": "2026-12-01",
+     "value": 19.5819
+    },
+    {
+     "date": "2026-12-02",
+     "value": 19.6101
+    },
+    {
+     "date": "2026-12-03",
+     "value": 19.6537
+    },
+    {
+     "date": "2026-12-04",
+     "value": 19.8039
+    },
+    {
+     "date": "2026-12-07",
+     "value": 19.8043
+    }
+   ]
+  },
   "y10_eur_aaa": {
    "source": "BCE, curva de bonos AAA de la zona euro (rendimiento cupón cero)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
@@ -3168,10 +3818,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "obs": [
     {
-     "date": "2026-11-20",
-     "value": 4.92
-    },
-    {
      "date": "2026-11-23",
      "value": 4.92
     },
@@ -3202,6 +3848,10 @@
     {
      "date": "2026-12-03",
      "value": 5.08
+    },
+    {
+     "date": "2026-12-04",
+     "value": 5.01
     }
    ]
   },
@@ -3276,10 +3926,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DGS2",
    "obs": [
     {
-     "date": "2026-11-20",
-     "value": 4.63
-    },
-    {
      "date": "2026-11-23",
      "value": 4.63
     },
@@ -3310,534 +3956,10 @@
     {
      "date": "2026-12-03",
      "value": 4.86
-    }
-   ]
-  },
-  "dfr_recourse_ecb": {
-   "source": "BCE, estado financiero semanal (ECB Data Portal)",
-   "source_url": "https://data.ecb.europa.eu/data/datasets/ILM",
-   "obs": [
-    {
-     "date": "2026-08-21",
-     "value": 2003.004
-    },
-    {
-     "date": "2026-08-28",
-     "value": 2005.87
-    },
-    {
-     "date": "2026-09-04",
-     "value": 2005.194
-    },
-    {
-     "date": "2026-09-11",
-     "value": 1962.749
-    },
-    {
-     "date": "2026-09-18",
-     "value": 1955.874
-    },
-    {
-     "date": "2026-09-25",
-     "value": 1956.554
-    },
-    {
-     "date": "2026-10-02",
-     "value": 1959.733
-    },
-    {
-     "date": "2026-10-09",
-     "value": 1954.655
-    },
-    {
-     "date": "2026-10-16",
-     "value": 1962.19
-    },
-    {
-     "date": "2026-10-23",
-     "value": 1943.141
-    },
-    {
-     "date": "2026-10-30",
-     "value": 1899.463
-    },
-    {
-     "date": "2026-11-06",
-     "value": 1897.04
-    },
-    {
-     "date": "2026-11-13",
-     "value": 1915.012
-    },
-    {
-     "date": "2026-11-20",
-     "value": 1921.568
-    },
-    {
-     "date": "2026-11-27",
-     "value": 1851.609
-    }
-   ]
-  },
-  "eurusd": {
-   "source": "BCE, tipos de referencia",
-   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "obs": [
-    {
-     "date": "2026-11-16",
-     "value": 1.1014
-    },
-    {
-     "date": "2026-11-17",
-     "value": 1.0989
-    },
-    {
-     "date": "2026-11-18",
-     "value": 1.0968
-    },
-    {
-     "date": "2026-11-19",
-     "value": 1.0992
-    },
-    {
-     "date": "2026-11-20",
-     "value": 1.099
-    },
-    {
-     "date": "2026-11-23",
-     "value": 1.0939
-    },
-    {
-     "date": "2026-11-24",
-     "value": 1.0963
-    },
-    {
-     "date": "2026-11-25",
-     "value": 1.0935
-    },
-    {
-     "date": "2026-11-26",
-     "value": 1.0975
-    },
-    {
-     "date": "2026-11-27",
-     "value": 1.0957
-    },
-    {
-     "date": "2026-11-30",
-     "value": 1.0894
-    },
-    {
-     "date": "2026-12-01",
-     "value": 1.0907
-    },
-    {
-     "date": "2026-12-02",
-     "value": 1.0856
-    },
-    {
-     "date": "2026-12-03",
-     "value": 1.0827
     },
     {
      "date": "2026-12-04",
-     "value": 1.0801
-    }
-   ]
-  },
-  "gbpeur": {
-   "source": "BCE, tipos de referencia (inverso de EUR/GBP)",
-   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "obs": [
-    {
-     "date": "2026-11-16",
-     "value": 1.1983
-    },
-    {
-     "date": "2026-11-17",
-     "value": 1.2004
-    },
-    {
-     "date": "2026-11-18",
-     "value": 1.2006
-    },
-    {
-     "date": "2026-11-19",
-     "value": 1.1964
-    },
-    {
-     "date": "2026-11-20",
-     "value": 1.1942
-    },
-    {
-     "date": "2026-11-23",
-     "value": 1.1951
-    },
-    {
-     "date": "2026-11-24",
-     "value": 1.1947
-    },
-    {
-     "date": "2026-11-25",
-     "value": 1.1943
-    },
-    {
-     "date": "2026-11-26",
-     "value": 1.194
-    },
-    {
-     "date": "2026-11-27",
-     "value": 1.1975
-    },
-    {
-     "date": "2026-11-30",
-     "value": 1.1977
-    },
-    {
-     "date": "2026-12-01",
-     "value": 1.197
-    },
-    {
-     "date": "2026-12-02",
-     "value": 1.1993
-    },
-    {
-     "date": "2026-12-03",
-     "value": 1.199
-    },
-    {
-     "date": "2026-12-04",
-     "value": 1.1989
-    }
-   ]
-  },
-  "gbpusd": {
-   "source": "BCE, tipos de referencia (cruce EUR/USD ÷ EUR/GBP)",
-   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "obs": [
-    {
-     "date": "2026-11-16",
-     "value": 1.3198
-    },
-    {
-     "date": "2026-11-17",
-     "value": 1.3191
-    },
-    {
-     "date": "2026-11-18",
-     "value": 1.3168
-    },
-    {
-     "date": "2026-11-19",
-     "value": 1.3151
-    },
-    {
-     "date": "2026-11-20",
-     "value": 1.3125
-    },
-    {
-     "date": "2026-11-23",
-     "value": 1.3074
-    },
-    {
-     "date": "2026-11-24",
-     "value": 1.3098
-    },
-    {
-     "date": "2026-11-25",
-     "value": 1.306
-    },
-    {
-     "date": "2026-11-26",
-     "value": 1.3104
-    },
-    {
-     "date": "2026-11-27",
-     "value": 1.3122
-    },
-    {
-     "date": "2026-11-30",
-     "value": 1.3048
-    },
-    {
-     "date": "2026-12-01",
-     "value": 1.3056
-    },
-    {
-     "date": "2026-12-02",
-     "value": 1.3019
-    },
-    {
-     "date": "2026-12-03",
-     "value": 1.2982
-    },
-    {
-     "date": "2026-12-04",
-     "value": 1.2949
-    }
-   ]
-  },
-  "ltro_ecb": {
-   "source": "BCE, estado financiero semanal (ECB Data Portal)",
-   "source_url": "https://data.ecb.europa.eu/data/datasets/ILM",
-   "obs": [
-    {
-     "date": "2026-08-21",
-     "value": 14.23
-    },
-    {
-     "date": "2026-08-28",
-     "value": 14.305
-    },
-    {
-     "date": "2026-09-04",
-     "value": 14.305
-    },
-    {
-     "date": "2026-09-11",
-     "value": 14.305
-    },
-    {
-     "date": "2026-09-18",
-     "value": 14.305
-    },
-    {
-     "date": "2026-09-25",
-     "value": 14.305
-    },
-    {
-     "date": "2026-10-02",
-     "value": 16.192
-    },
-    {
-     "date": "2026-10-09",
-     "value": 16.192
-    },
-    {
-     "date": "2026-10-16",
-     "value": 16.192
-    },
-    {
-     "date": "2026-10-23",
-     "value": 16.192
-    },
-    {
-     "date": "2026-10-30",
-     "value": 21.524
-    },
-    {
-     "date": "2026-11-06",
-     "value": 21.524
-    },
-    {
-     "date": "2026-11-13",
-     "value": 21.524
-    },
-    {
-     "date": "2026-11-20",
-     "value": 21.524
-    },
-    {
-     "date": "2026-11-27",
-     "value": 29.17
-    }
-   ]
-  },
-  "mro_ecb": {
-   "source": "BCE, estado financiero semanal (ECB Data Portal)",
-   "source_url": "https://data.ecb.europa.eu/data/datasets/ILM",
-   "obs": [
-    {
-     "date": "2026-08-21",
-     "value": 16.709
-    },
-    {
-     "date": "2026-08-28",
-     "value": 18.005
-    },
-    {
-     "date": "2026-09-04",
-     "value": 13.866
-    },
-    {
-     "date": "2026-09-11",
-     "value": 12.241
-    },
-    {
-     "date": "2026-09-18",
-     "value": 14.892
-    },
-    {
-     "date": "2026-09-25",
-     "value": 14.557
-    },
-    {
-     "date": "2026-10-02",
-     "value": 21.905
-    },
-    {
-     "date": "2026-10-09",
-     "value": 18.084
-    },
-    {
-     "date": "2026-10-16",
-     "value": 18.51
-    },
-    {
-     "date": "2026-10-23",
-     "value": 19.253
-    },
-    {
-     "date": "2026-10-30",
-     "value": 27.048
-    },
-    {
-     "date": "2026-11-06",
-     "value": 16.839
-    },
-    {
-     "date": "2026-11-13",
-     "value": 16.002
-    },
-    {
-     "date": "2026-11-20",
-     "value": 20.66
-    },
-    {
-     "date": "2026-11-27",
-     "value": 28.115
-    }
-   ]
-  },
-  "usdbrl": {
-   "source": "BCE, tipos de referencia (cruce EUR/BRL ÷ EUR/USD)",
-   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "obs": [
-    {
-     "date": "2026-11-16",
-     "value": 5.7053
-    },
-    {
-     "date": "2026-11-17",
-     "value": 5.7821
-    },
-    {
-     "date": "2026-11-18",
-     "value": 5.8186
-    },
-    {
-     "date": "2026-11-19",
-     "value": 5.892
-    },
-    {
-     "date": "2026-11-20",
-     "value": 5.938
-    },
-    {
-     "date": "2026-11-23",
-     "value": 5.9979
-    },
-    {
-     "date": "2026-11-24",
-     "value": 5.8697
-    },
-    {
-     "date": "2026-11-25",
-     "value": 5.9013
-    },
-    {
-     "date": "2026-11-26",
-     "value": 5.7651
-    },
-    {
-     "date": "2026-11-27",
-     "value": 5.4984
-    },
-    {
-     "date": "2026-11-30",
-     "value": 5.5593
-    },
-    {
-     "date": "2026-12-01",
-     "value": 5.5566
-    },
-    {
-     "date": "2026-12-02",
-     "value": 5.5928
-    },
-    {
-     "date": "2026-12-03",
-     "value": 5.6228
-    },
-    {
-     "date": "2026-12-04",
-     "value": 5.7035
-    }
-   ]
-  },
-  "usdmxn": {
-   "source": "BCE, tipos de referencia (cruce EUR/MXN ÷ EUR/USD)",
-   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-   "obs": [
-    {
-     "date": "2026-11-16",
-     "value": 18.5608
-    },
-    {
-     "date": "2026-11-17",
-     "value": 18.4635
-    },
-    {
-     "date": "2026-11-18",
-     "value": 18.5757
-    },
-    {
-     "date": "2026-11-19",
-     "value": 18.9179
-    },
-    {
-     "date": "2026-11-20",
-     "value": 19.0671
-    },
-    {
-     "date": "2026-11-23",
-     "value": 19.2456
-    },
-    {
-     "date": "2026-11-24",
-     "value": 19.2683
-    },
-    {
-     "date": "2026-11-25",
-     "value": 19.7002
-    },
-    {
-     "date": "2026-11-26",
-     "value": 19.6713
-    },
-    {
-     "date": "2026-11-27",
-     "value": 19.5121
-    },
-    {
-     "date": "2026-11-30",
-     "value": 19.6986
-    },
-    {
-     "date": "2026-12-01",
-     "value": 19.5819
-    },
-    {
-     "date": "2026-12-02",
-     "value": 19.6101
-    },
-    {
-     "date": "2026-12-03",
-     "value": 19.6537
-    },
-    {
-     "date": "2026-12-04",
-     "value": 19.8039
+     "value": 4.79
     }
    ]
   }
