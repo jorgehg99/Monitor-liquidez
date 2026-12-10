@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T10:47:42+00:00",
+ "generated": "2026-12-10T22:28:46+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
-  "BCE €STR: ERROR TimeoutError: The read operation timed out",
+  "BCE €STR: ok (+15)",
   "BCE divisas: ok (+75)",
   "BCE balance semanal: ok (+45)",
-  "FRED: ok (+204)",
+  "FRED: ok (+205)",
   "FRED tipos oficiales de la Fed: ok (+15)",
   "IPC EE. UU.: ok (+32)",
   "BCE tipos oficiales: ok (+45)",
@@ -122,6 +122,10 @@
     {
      "date": "2026-12-09",
      "value": 2.11
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2.13
     }
    ]
   },
@@ -546,10 +550,6 @@
    "source_url": "https://fred.stlouisfed.org/series/CPILFENS",
    "obs": [
     {
-     "date": "2025-05",
-     "value": 2.8
-    },
-    {
      "date": "2025-06",
      "value": 2.9
     },
@@ -608,6 +608,10 @@
     {
      "date": "2026-09",
      "value": 2.6
+    },
+    {
+     "date": "2026-11",
+     "value": 2.9
     }
    ]
   },
@@ -912,10 +916,6 @@
    "source_url": "https://fred.stlouisfed.org/series/CPIAUCNS",
    "obs": [
     {
-     "date": "2025-05",
-     "value": 2.4
-    },
-    {
      "date": "2025-06",
      "value": 2.7
     },
@@ -973,6 +973,10 @@
     },
     {
      "date": "2026-09",
+     "value": 3.7
+    },
+    {
+     "date": "2026-11",
      "value": 3.7
     }
    ]
@@ -1558,10 +1562,6 @@
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "obs": [
     {
-     "date": "2026-11-24",
-     "value": 3.88
-    },
-    {
      "date": "2026-11-25",
      "value": 3.88
     },
@@ -1596,6 +1596,76 @@
     {
      "date": "2026-12-08",
      "value": 3.89
+    },
+    {
+     "date": "2026-12-09",
+     "value": 3.89
+    }
+   ]
+  },
+  "estr": {
+   "source": "BCE (ECB Data Portal)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT",
+   "obs": [
+    {
+     "date": "2026-11-19",
+     "value": 2.441
+    },
+    {
+     "date": "2026-11-20",
+     "value": 2.444
+    },
+    {
+     "date": "2026-11-23",
+     "value": 2.443
+    },
+    {
+     "date": "2026-11-24",
+     "value": 2.444
+    },
+    {
+     "date": "2026-11-25",
+     "value": 2.444
+    },
+    {
+     "date": "2026-11-26",
+     "value": 2.445
+    },
+    {
+     "date": "2026-11-27",
+     "value": 2.443
+    },
+    {
+     "date": "2026-11-30",
+     "value": 2.445
+    },
+    {
+     "date": "2026-12-01",
+     "value": 2.444
+    },
+    {
+     "date": "2026-12-02",
+     "value": 2.444
+    },
+    {
+     "date": "2026-12-03",
+     "value": 2.445
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2.445
+    },
+    {
+     "date": "2026-12-07",
+     "value": 2.445
+    },
+    {
+     "date": "2026-12-08",
+     "value": 2.446
+    },
+    {
+     "date": "2026-12-09",
+     "value": 2.444
     }
    ]
   },
@@ -1603,10 +1673,6 @@
    "source": "BCE, tipos de referencia",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "obs": [
-    {
-     "date": "2026-11-19",
-     "value": 1.0992
-    },
     {
      "date": "2026-11-20",
      "value": 1.099
@@ -1662,6 +1728,10 @@
     {
      "date": "2026-12-09",
      "value": 1.088
+    },
+    {
+     "date": "2026-12-10",
+     "value": 1.0855
     }
    ]
   },
@@ -1669,10 +1739,6 @@
    "source": "FRED (WALCL)",
    "source_url": "https://fred.stlouisfed.org/series/WALCL",
    "obs": [
-    {
-     "date": "2026-09-30",
-     "value": 6743.031
-    },
     {
      "date": "2026-10-07",
      "value": 6747.56
@@ -1708,6 +1774,10 @@
     {
      "date": "2026-12-02",
      "value": 6737.773
+    },
+    {
+     "date": "2026-12-09",
+     "value": 6743.107
     }
    ]
   },
@@ -1768,10 +1838,6 @@
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "obs": [
     {
-     "date": "2026-11-19",
-     "value": 1.1964
-    },
-    {
      "date": "2026-11-20",
      "value": 1.1942
     },
@@ -1826,6 +1892,10 @@
     {
      "date": "2026-12-09",
      "value": 1.1992
+    },
+    {
+     "date": "2026-12-10",
+     "value": 1.1988
     }
    ]
   },
@@ -1833,10 +1903,6 @@
    "source": "BCE, tipos de referencia (cruce EUR/USD ÷ EUR/GBP)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "obs": [
-    {
-     "date": "2026-11-19",
-     "value": 1.3151
-    },
     {
      "date": "2026-11-20",
      "value": 1.3125
@@ -1892,6 +1958,10 @@
     {
      "date": "2026-12-09",
      "value": 1.3047
+    },
+    {
+     "date": "2026-12-10",
+     "value": 1.3013
     }
    ]
   },
@@ -2050,10 +2120,6 @@
    "source_url": "https://fred.stlouisfed.org/series/IORB",
    "obs": [
     {
-     "date": "2026-12-06",
-     "value": 3.9
-    },
-    {
      "date": "2026-12-07",
      "value": 3.9
     },
@@ -2067,6 +2133,10 @@
     },
     {
      "date": "2026-12-10",
+     "value": 4.15
+    },
+    {
+     "date": "2026-12-11",
      "value": 4.15
     }
    ]
@@ -2458,10 +2528,6 @@
    "source_url": "https://fred.stlouisfed.org/series/BAMLEMCBPIOAS",
    "obs": [
     {
-     "date": "2026-11-25",
-     "value": 203.0
-    },
-    {
      "date": "2026-11-26",
      "value": 202.0
     },
@@ -2496,6 +2562,10 @@
     {
      "date": "2026-12-08",
      "value": 190.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 191.0
     }
    ]
   },
@@ -2503,10 +2573,6 @@
    "source": "FRED (BAMLEMIBHGCRPIOAS)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLEMIBHGCRPIOAS",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 113.0
-    },
     {
      "date": "2026-11-26",
      "value": 113.0
@@ -2542,6 +2608,10 @@
     {
      "date": "2026-12-08",
      "value": 108.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 109.0
     }
    ]
   },
@@ -2549,10 +2619,6 @@
    "source": "FRED (BAMLEMHBHYCRPIOAS)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLEMHBHYCRPIOAS",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 452.0
-    },
     {
      "date": "2026-11-26",
      "value": 452.0
@@ -2588,6 +2654,10 @@
     {
      "date": "2026-12-08",
      "value": 415.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 417.0
     }
    ]
   },
@@ -2595,10 +2665,6 @@
    "source": "FRED (BAMLHE00EHYIOAS)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLHE00EHYIOAS",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 368.0
-    },
     {
      "date": "2026-11-26",
      "value": 359.0
@@ -2634,6 +2700,10 @@
     {
      "date": "2026-12-08",
      "value": 359.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 359.0
     }
    ]
   },
@@ -2641,10 +2711,6 @@
    "source": "FRED (BAMLC0A3CA)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLC0A3CA",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 82.0
-    },
     {
      "date": "2026-11-26",
      "value": 82.0
@@ -2680,6 +2746,10 @@
     {
      "date": "2026-12-08",
      "value": 78.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 79.0
     }
    ]
   },
@@ -2687,10 +2757,6 @@
    "source": "FRED (BAMLC0A2CAA)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLC0A2CAA",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 72.0
-    },
     {
      "date": "2026-11-26",
      "value": 72.0
@@ -2726,6 +2792,10 @@
     {
      "date": "2026-12-08",
      "value": 67.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 68.0
     }
    ]
   },
@@ -2733,10 +2803,6 @@
    "source": "FRED (BAMLH0A2HYB)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A2HYB",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 413.0
-    },
     {
      "date": "2026-11-26",
      "value": 413.0
@@ -2772,6 +2838,10 @@
     {
      "date": "2026-12-08",
      "value": 397.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 404.0
     }
    ]
   },
@@ -2779,10 +2849,6 @@
    "source": "FRED (BAMLH0A1HYBB)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A1HYBB",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 228.0
-    },
     {
      "date": "2026-11-26",
      "value": 228.0
@@ -2818,6 +2884,10 @@
     {
      "date": "2026-12-08",
      "value": 214.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 217.0
     }
    ]
   },
@@ -2825,10 +2895,6 @@
    "source": "FRED (BAMLC0A4CBBB)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 124.0
-    },
     {
      "date": "2026-11-26",
      "value": 124.0
@@ -2864,6 +2930,10 @@
     {
      "date": "2026-12-08",
      "value": 120.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 120.0
     }
    ]
   },
@@ -2871,10 +2941,6 @@
    "source": "FRED (BAMLH0A0HYM2)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 377.0
-    },
     {
      "date": "2026-11-26",
      "value": 377.0
@@ -2910,6 +2976,10 @@
     {
      "date": "2026-12-08",
      "value": 360.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 365.0
     }
    ]
   },
@@ -2917,10 +2987,6 @@
    "source": "FRED (BAMLC0A0CM)",
    "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 99.0
-    },
     {
      "date": "2026-11-26",
      "value": 99.0
@@ -2956,6 +3022,10 @@
     {
      "date": "2026-12-08",
      "value": 95.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 95.0
     }
    ]
   },
@@ -2963,10 +3033,6 @@
    "source": "FRED (WRESBAL)",
    "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
    "obs": [
-    {
-     "date": "2026-09-30",
-     "value": 2948.09
-    },
     {
      "date": "2026-10-07",
      "value": 3029.66
@@ -3002,6 +3068,10 @@
     {
      "date": "2026-12-02",
      "value": 2905.42
+    },
+    {
+     "date": "2026-12-09",
+     "value": 2992.3
     }
    ]
   },
@@ -3009,10 +3079,6 @@
    "source": "Federal Reserve Bank of New York (API de operaciones)",
    "source_url": "https://www.newyorkfed.org/markets/desk-operations/reverse-repo",
    "obs": [
-    {
-     "date": "2026-12-04",
-     "value": 0.504
-    },
     {
      "date": "2026-12-07",
      "value": 0.686
@@ -3024,6 +3090,10 @@
     {
      "date": "2026-12-09",
      "value": 0.281
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2.645
     }
    ]
   },
@@ -3031,10 +3101,6 @@
    "source": "Federal Reserve Bank of New York (API)",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
    "obs": [
-    {
-     "date": "2026-11-24",
-     "value": 3.94
-    },
     {
      "date": "2026-11-25",
      "value": 3.95
@@ -3070,6 +3136,10 @@
     {
      "date": "2026-12-08",
      "value": 3.91
+    },
+    {
+     "date": "2026-12-09",
+     "value": 3.91
     }
    ]
   },
@@ -3077,10 +3147,6 @@
    "source": "Federal Reserve Bank of New York (API)",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr-averages-and-index",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 3.92601
-    },
     {
      "date": "2026-11-27",
      "value": 3.92666
@@ -3116,6 +3182,10 @@
     {
      "date": "2026-12-09",
      "value": 3.93603
+    },
+    {
+     "date": "2026-12-10",
+     "value": 3.93703
     }
    ]
   },
@@ -3123,10 +3193,6 @@
    "source": "Federal Reserve Bank of New York (API)",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr-averages-and-index",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 3.85639
-    },
     {
      "date": "2026-11-27",
      "value": 3.86324
@@ -3162,6 +3228,10 @@
     {
      "date": "2026-12-09",
      "value": 3.90396
+    },
+    {
+     "date": "2026-12-10",
+     "value": 3.90721
     }
    ]
   },
@@ -3228,10 +3298,6 @@
    "source_url": "https://www.newyorkfed.org/markets/desk-operations/repo",
    "obs": [
     {
-     "date": "2026-12-04",
-     "value": 0.001
-    },
-    {
      "date": "2026-12-07",
      "value": 0.008
     },
@@ -3242,6 +3308,10 @@
     {
      "date": "2026-12-09",
      "value": 0.009
+    },
+    {
+     "date": "2026-12-10",
+     "value": 0.003
     }
    ]
   },
@@ -3249,10 +3319,6 @@
    "source": "FRED (DTB1YR)",
    "source_url": "https://fred.stlouisfed.org/series/DTB1YR",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 4.35
-    },
     {
      "date": "2026-11-27",
      "value": 4.39
@@ -3284,6 +3350,10 @@
     {
      "date": "2026-12-08",
      "value": 4.48
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.48
     }
    ]
   },
@@ -3291,10 +3361,6 @@
    "source": "FRED (DTB3)",
    "source_url": "https://fred.stlouisfed.org/series/DTB3",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 4.16
-    },
     {
      "date": "2026-11-27",
      "value": 4.17
@@ -3326,6 +3392,10 @@
     {
      "date": "2026-12-08",
      "value": 4.26
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.26
     }
    ]
   },
@@ -3333,10 +3403,6 @@
    "source": "FRED (DTB6)",
    "source_url": "https://fred.stlouisfed.org/series/DTB6",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 4.32
-    },
     {
      "date": "2026-11-27",
      "value": 4.34
@@ -3368,6 +3434,10 @@
     {
      "date": "2026-12-08",
      "value": 4.39
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.4
     }
    ]
   },
@@ -3375,10 +3445,6 @@
    "source": "FRED (WTREGEN)",
    "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
    "obs": [
-    {
-     "date": "2026-09-30",
-     "value": 948.674
-    },
     {
      "date": "2026-10-07",
      "value": 880.253
@@ -3414,6 +3480,10 @@
     {
      "date": "2026-12-02",
      "value": 962.7
+    },
+    {
+     "date": "2026-12-09",
+     "value": 867.519
     }
    ]
   },
@@ -3562,10 +3632,6 @@
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "obs": [
     {
-     "date": "2026-11-19",
-     "value": 5.892
-    },
-    {
      "date": "2026-11-20",
      "value": 5.938
     },
@@ -3620,6 +3686,10 @@
     {
      "date": "2026-12-09",
      "value": 5.6887
+    },
+    {
+     "date": "2026-12-10",
+     "value": 5.7119
     }
    ]
   },
@@ -3627,10 +3697,6 @@
    "source": "BCE, tipos de referencia (cruce EUR/MXN ÷ EUR/USD)",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "obs": [
-    {
-     "date": "2026-11-19",
-     "value": 18.9179
-    },
     {
      "date": "2026-11-20",
      "value": 19.0671
@@ -3686,6 +3752,10 @@
     {
      "date": "2026-12-09",
      "value": 19.7963
+    },
+    {
+     "date": "2026-12-10",
+     "value": 19.82
     }
    ]
   },
@@ -3693,10 +3763,6 @@
    "source": "BCE, curva de bonos AAA de la zona euro (rendimiento cupón cero)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
    "obs": [
-    {
-     "date": "2026-11-18",
-     "value": 3.41
-    },
     {
      "date": "2026-11-19",
      "value": 3.442
@@ -3752,6 +3818,10 @@
     {
      "date": "2026-12-08",
      "value": 3.229
+    },
+    {
+     "date": "2026-12-09",
+     "value": 3.23
     }
    ]
   },
@@ -3759,10 +3829,6 @@
    "source": "FRED (DGS10)",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 4.85
-    },
     {
      "date": "2026-11-27",
      "value": 4.94
@@ -3794,6 +3860,10 @@
     {
      "date": "2026-12-08",
      "value": 5.01
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.92
     }
    ]
   },
@@ -3801,10 +3871,6 @@
    "source": "BCE, curva de bonos AAA de la zona euro (rendimiento cupón cero)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
    "obs": [
-    {
-     "date": "2026-11-18",
-     "value": 3.086
-    },
     {
      "date": "2026-11-19",
      "value": 3.125
@@ -3860,6 +3926,10 @@
     {
      "date": "2026-12-08",
      "value": 2.987
+    },
+    {
+     "date": "2026-12-09",
+     "value": 2.976
     }
    ]
   },
@@ -3867,10 +3937,6 @@
    "source": "FRED (DGS2)",
    "source_url": "https://fred.stlouisfed.org/series/DGS2",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 4.61
-    },
     {
      "date": "2026-11-27",
      "value": 4.69
@@ -3902,72 +3968,10 @@
     {
      "date": "2026-12-08",
      "value": 4.83
-    }
-   ]
-  },
-  "estr": {
-   "source": "BCE (ECB Data Portal)",
-   "source_url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT",
-   "obs": [
-    {
-     "date": "2026-11-18",
-     "value": 2.442
     },
     {
-     "date": "2026-11-19",
-     "value": 2.441
-    },
-    {
-     "date": "2026-11-20",
-     "value": 2.444
-    },
-    {
-     "date": "2026-11-23",
-     "value": 2.443
-    },
-    {
-     "date": "2026-11-24",
-     "value": 2.444
-    },
-    {
-     "date": "2026-11-25",
-     "value": 2.444
-    },
-    {
-     "date": "2026-11-26",
-     "value": 2.445
-    },
-    {
-     "date": "2026-11-27",
-     "value": 2.443
-    },
-    {
-     "date": "2026-11-30",
-     "value": 2.445
-    },
-    {
-     "date": "2026-12-01",
-     "value": 2.444
-    },
-    {
-     "date": "2026-12-02",
-     "value": 2.444
-    },
-    {
-     "date": "2026-12-03",
-     "value": 2.445
-    },
-    {
-     "date": "2026-12-04",
-     "value": 2.445
-    },
-    {
-     "date": "2026-12-07",
-     "value": 2.445
-    },
-    {
-     "date": "2026-12-08",
-     "value": 2.446
+     "date": "2026-12-09",
+     "value": 4.78
     }
    ]
   }
