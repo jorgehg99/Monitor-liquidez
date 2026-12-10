@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-09T20:41:35+00:00",
+ "generated": "2026-12-10T10:47:42+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
-  "BCE €STR: ok (+15)",
+  "BCE €STR: ERROR TimeoutError: The read operation timed out",
   "BCE divisas: ok (+75)",
   "BCE balance semanal: ok (+45)",
   "FRED: ok (+204)",
@@ -25,10 +25,6 @@
    "source": "Bank of England (base de datos)",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
-    {
-     "date": "2026-11-19",
-     "value": 4.0
-    },
     {
      "date": "2026-11-20",
      "value": 4.0
@@ -80,6 +76,10 @@
     {
      "date": "2026-12-08",
      "value": 4.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.0
     }
    ]
   },
@@ -87,10 +87,6 @@
    "source": "FRED (T10YIE)",
    "source_url": "https://fred.stlouisfed.org/series/T10YIE",
    "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 2.12
-    },
     {
      "date": "2026-11-27",
      "value": 2.15
@@ -122,6 +118,10 @@
     {
      "date": "2026-12-08",
      "value": 2.13
+    },
+    {
+     "date": "2026-12-09",
+     "value": 2.11
     }
    ]
   },
@@ -1599,72 +1599,6 @@
     }
    ]
   },
-  "estr": {
-   "source": "BCE (ECB Data Portal)",
-   "source_url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT",
-   "obs": [
-    {
-     "date": "2026-11-18",
-     "value": 2.442
-    },
-    {
-     "date": "2026-11-19",
-     "value": 2.441
-    },
-    {
-     "date": "2026-11-20",
-     "value": 2.444
-    },
-    {
-     "date": "2026-11-23",
-     "value": 2.443
-    },
-    {
-     "date": "2026-11-24",
-     "value": 2.444
-    },
-    {
-     "date": "2026-11-25",
-     "value": 2.444
-    },
-    {
-     "date": "2026-11-26",
-     "value": 2.445
-    },
-    {
-     "date": "2026-11-27",
-     "value": 2.443
-    },
-    {
-     "date": "2026-11-30",
-     "value": 2.445
-    },
-    {
-     "date": "2026-12-01",
-     "value": 2.444
-    },
-    {
-     "date": "2026-12-02",
-     "value": 2.444
-    },
-    {
-     "date": "2026-12-03",
-     "value": 2.445
-    },
-    {
-     "date": "2026-12-04",
-     "value": 2.445
-    },
-    {
-     "date": "2026-12-07",
-     "value": 2.445
-    },
-    {
-     "date": "2026-12-08",
-     "value": 2.446
-    }
-   ]
-  },
   "eurusd": {
    "source": "BCE, tipos de referencia",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
@@ -2116,10 +2050,6 @@
    "source_url": "https://fred.stlouisfed.org/series/IORB",
    "obs": [
     {
-     "date": "2026-12-05",
-     "value": 3.9
-    },
-    {
      "date": "2026-12-06",
      "value": 3.9
     },
@@ -2134,6 +2064,10 @@
     {
      "date": "2026-12-09",
      "value": 3.9
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.15
     }
    ]
   },
@@ -3236,10 +3170,6 @@
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
     {
-     "date": "2026-11-19",
-     "value": 3.9841
-    },
-    {
      "date": "2026-11-20",
      "value": 3.9837
     },
@@ -3286,6 +3216,10 @@
     {
      "date": "2026-12-07",
      "value": 3.9857
+    },
+    {
+     "date": "2026-12-08",
+     "value": 3.9856
     }
    ]
   },
@@ -3315,10 +3249,6 @@
    "source": "FRED (DTB1YR)",
    "source_url": "https://fred.stlouisfed.org/series/DTB1YR",
    "obs": [
-    {
-     "date": "2026-11-24",
-     "value": 4.38
-    },
     {
      "date": "2026-11-25",
      "value": 4.35
@@ -3350,6 +3280,10 @@
     {
      "date": "2026-12-07",
      "value": 4.46
+    },
+    {
+     "date": "2026-12-08",
+     "value": 4.48
     }
    ]
   },
@@ -3357,10 +3291,6 @@
    "source": "FRED (DTB3)",
    "source_url": "https://fred.stlouisfed.org/series/DTB3",
    "obs": [
-    {
-     "date": "2026-11-24",
-     "value": 4.18
-    },
     {
      "date": "2026-11-25",
      "value": 4.16
@@ -3392,6 +3322,10 @@
     {
      "date": "2026-12-07",
      "value": 4.26
+    },
+    {
+     "date": "2026-12-08",
+     "value": 4.26
     }
    ]
   },
@@ -3399,10 +3333,6 @@
    "source": "FRED (DTB6)",
    "source_url": "https://fred.stlouisfed.org/series/DTB6",
    "obs": [
-    {
-     "date": "2026-11-24",
-     "value": 4.34
-    },
     {
      "date": "2026-11-25",
      "value": 4.32
@@ -3433,6 +3363,10 @@
     },
     {
      "date": "2026-12-07",
+     "value": 4.39
+    },
+    {
+     "date": "2026-12-08",
      "value": 4.39
     }
    ]
@@ -3826,10 +3760,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "obs": [
     {
-     "date": "2026-11-24",
-     "value": 4.91
-    },
-    {
      "date": "2026-11-25",
      "value": 4.85
     },
@@ -3859,6 +3789,10 @@
     },
     {
      "date": "2026-12-07",
+     "value": 5.01
+    },
+    {
+     "date": "2026-12-08",
      "value": 5.01
     }
    ]
@@ -3934,10 +3868,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DGS2",
    "obs": [
     {
-     "date": "2026-11-24",
-     "value": 4.63
-    },
-    {
      "date": "2026-11-25",
      "value": 4.61
     },
@@ -3968,6 +3898,76 @@
     {
      "date": "2026-12-07",
      "value": 4.79
+    },
+    {
+     "date": "2026-12-08",
+     "value": 4.83
+    }
+   ]
+  },
+  "estr": {
+   "source": "BCE (ECB Data Portal)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT",
+   "obs": [
+    {
+     "date": "2026-11-18",
+     "value": 2.442
+    },
+    {
+     "date": "2026-11-19",
+     "value": 2.441
+    },
+    {
+     "date": "2026-11-20",
+     "value": 2.444
+    },
+    {
+     "date": "2026-11-23",
+     "value": 2.443
+    },
+    {
+     "date": "2026-11-24",
+     "value": 2.444
+    },
+    {
+     "date": "2026-11-25",
+     "value": 2.444
+    },
+    {
+     "date": "2026-11-26",
+     "value": 2.445
+    },
+    {
+     "date": "2026-11-27",
+     "value": 2.443
+    },
+    {
+     "date": "2026-11-30",
+     "value": 2.445
+    },
+    {
+     "date": "2026-12-01",
+     "value": 2.444
+    },
+    {
+     "date": "2026-12-02",
+     "value": 2.444
+    },
+    {
+     "date": "2026-12-03",
+     "value": 2.445
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2.445
+    },
+    {
+     "date": "2026-12-07",
+     "value": 2.445
+    },
+    {
+     "date": "2026-12-08",
+     "value": 2.446
     }
    ]
   }
