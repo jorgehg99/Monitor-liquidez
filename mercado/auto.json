@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:28:46+00:00",
+ "generated": "2026-12-11T11:46:45+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
@@ -25,10 +25,6 @@
    "source": "Bank of England (base de datos)",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
-    {
-     "date": "2026-11-20",
-     "value": 4.0
-    },
     {
      "date": "2026-11-23",
      "value": 4.0
@@ -79,6 +75,10 @@
     },
     {
      "date": "2026-12-09",
+     "value": 4.0
+    },
+    {
+     "date": "2026-12-10",
      "value": 4.0
     }
    ]
@@ -1608,10 +1608,6 @@
    "source_url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT",
    "obs": [
     {
-     "date": "2026-11-19",
-     "value": 2.441
-    },
-    {
      "date": "2026-11-20",
      "value": 2.444
     },
@@ -1666,6 +1662,10 @@
     {
      "date": "2026-12-09",
      "value": 2.444
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2.443
     }
    ]
   },
@@ -3240,10 +3240,6 @@
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
     {
-     "date": "2026-11-20",
-     "value": 3.9837
-    },
-    {
      "date": "2026-11-23",
      "value": 3.9847
     },
@@ -3289,6 +3285,10 @@
     },
     {
      "date": "2026-12-08",
+     "value": 3.9856
+    },
+    {
+     "date": "2026-12-09",
      "value": 3.9856
     }
    ]
@@ -3764,10 +3764,6 @@
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
    "obs": [
     {
-     "date": "2026-11-19",
-     "value": 3.442
-    },
-    {
      "date": "2026-11-20",
      "value": 3.361
     },
@@ -3822,6 +3818,10 @@
     {
      "date": "2026-12-09",
      "value": 3.23
+    },
+    {
+     "date": "2026-12-10",
+     "value": 3.201
     }
    ]
   },
@@ -3871,10 +3871,6 @@
    "source": "BCE, curva de bonos AAA de la zona euro (rendimiento cupón cero)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
    "obs": [
-    {
-     "date": "2026-11-19",
-     "value": 3.125
-    },
     {
      "date": "2026-11-20",
      "value": 3.03
@@ -3930,6 +3926,10 @@
     {
      "date": "2026-12-09",
      "value": 2.976
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2.975
     }
    ]
   },
