@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-11T23:18:14+00:00",
+ "generated": "2026-12-12T11:57:51+00:00",
  "log": [
-  "NY Fed tipos: ERROR HTTPError: HTTP Error 404: Not Found",
+  "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
   "BCE €STR: ok (+15)",
   "BCE divisas: ok (+75)",
@@ -1557,6 +1557,52 @@
     }
    ]
   },
+  "effr": {
+   "source": "Federal Reserve Bank of New York (API)",
+   "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
+   "obs": [
+    {
+     "date": "2026-11-27",
+     "value": 3.88
+    },
+    {
+     "date": "2026-11-30",
+     "value": 3.89
+    },
+    {
+     "date": "2026-12-01",
+     "value": 3.89
+    },
+    {
+     "date": "2026-12-02",
+     "value": 3.89
+    },
+    {
+     "date": "2026-12-03",
+     "value": 3.89
+    },
+    {
+     "date": "2026-12-04",
+     "value": 3.89
+    },
+    {
+     "date": "2026-12-07",
+     "value": 3.89
+    },
+    {
+     "date": "2026-12-08",
+     "value": 3.89
+    },
+    {
+     "date": "2026-12-09",
+     "value": 3.89
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.14
+    }
+   ]
+  },
   "estr": {
    "source": "BCE (ECB Data Portal)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT",
@@ -3051,6 +3097,144 @@
     }
    ]
   },
+  "sofr": {
+   "source": "Federal Reserve Bank of New York (API)",
+   "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+   "obs": [
+    {
+     "date": "2026-11-27",
+     "value": 3.98
+    },
+    {
+     "date": "2026-11-30",
+     "value": 4.03
+    },
+    {
+     "date": "2026-12-01",
+     "value": 4.02
+    },
+    {
+     "date": "2026-12-02",
+     "value": 3.99
+    },
+    {
+     "date": "2026-12-03",
+     "value": 3.93
+    },
+    {
+     "date": "2026-12-04",
+     "value": 3.91
+    },
+    {
+     "date": "2026-12-07",
+     "value": 3.91
+    },
+    {
+     "date": "2026-12-08",
+     "value": 3.91
+    },
+    {
+     "date": "2026-12-09",
+     "value": 3.91
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.15
+    }
+   ]
+  },
+  "sofr_avg_30d": {
+   "source": "Federal Reserve Bank of New York (API)",
+   "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr-averages-and-index",
+   "obs": [
+    {
+     "date": "2026-11-30",
+     "value": 3.93033
+    },
+    {
+     "date": "2026-12-01",
+     "value": 3.93302
+    },
+    {
+     "date": "2026-12-02",
+     "value": 3.93536
+    },
+    {
+     "date": "2026-12-03",
+     "value": 3.9367
+    },
+    {
+     "date": "2026-12-04",
+     "value": 3.93536
+    },
+    {
+     "date": "2026-12-07",
+     "value": 3.93468
+    },
+    {
+     "date": "2026-12-08",
+     "value": 3.93536
+    },
+    {
+     "date": "2026-12-09",
+     "value": 3.93603
+    },
+    {
+     "date": "2026-12-10",
+     "value": 3.93703
+    },
+    {
+     "date": "2026-12-11",
+     "value": 3.94574
+    }
+   ]
+  },
+  "sofr_avg_90d": {
+   "source": "Federal Reserve Bank of New York (API)",
+   "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr-averages-and-index",
+   "obs": [
+    {
+     "date": "2026-11-30",
+     "value": 3.874
+    },
+    {
+     "date": "2026-12-01",
+     "value": 3.87815
+    },
+    {
+     "date": "2026-12-02",
+     "value": 3.8823
+    },
+    {
+     "date": "2026-12-03",
+     "value": 3.886
+    },
+    {
+     "date": "2026-12-04",
+     "value": 3.88915
+    },
+    {
+     "date": "2026-12-07",
+     "value": 3.8979
+    },
+    {
+     "date": "2026-12-08",
+     "value": 3.90093
+    },
+    {
+     "date": "2026-12-09",
+     "value": 3.90396
+    },
+    {
+     "date": "2026-12-10",
+     "value": 3.90721
+    },
+    {
+     "date": "2026-12-11",
+     "value": 3.91317
+    }
+   ]
+  },
   "sonia": {
    "source": "Bank of England (base de datos)",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
@@ -3808,190 +3992,6 @@
     {
      "date": "2026-12-10",
      "value": 4.78
-    }
-   ]
-  },
-  "effr": {
-   "source": "Federal Reserve Bank of New York (API)",
-   "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
-   "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 3.88
-    },
-    {
-     "date": "2026-11-27",
-     "value": 3.88
-    },
-    {
-     "date": "2026-11-30",
-     "value": 3.89
-    },
-    {
-     "date": "2026-12-01",
-     "value": 3.89
-    },
-    {
-     "date": "2026-12-02",
-     "value": 3.89
-    },
-    {
-     "date": "2026-12-03",
-     "value": 3.89
-    },
-    {
-     "date": "2026-12-04",
-     "value": 3.89
-    },
-    {
-     "date": "2026-12-07",
-     "value": 3.89
-    },
-    {
-     "date": "2026-12-08",
-     "value": 3.89
-    },
-    {
-     "date": "2026-12-09",
-     "value": 3.89
-    }
-   ]
-  },
-  "sofr": {
-   "source": "Federal Reserve Bank of New York (API)",
-   "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-   "obs": [
-    {
-     "date": "2026-11-25",
-     "value": 3.95
-    },
-    {
-     "date": "2026-11-27",
-     "value": 3.98
-    },
-    {
-     "date": "2026-11-30",
-     "value": 4.03
-    },
-    {
-     "date": "2026-12-01",
-     "value": 4.02
-    },
-    {
-     "date": "2026-12-02",
-     "value": 3.99
-    },
-    {
-     "date": "2026-12-03",
-     "value": 3.93
-    },
-    {
-     "date": "2026-12-04",
-     "value": 3.91
-    },
-    {
-     "date": "2026-12-07",
-     "value": 3.91
-    },
-    {
-     "date": "2026-12-08",
-     "value": 3.91
-    },
-    {
-     "date": "2026-12-09",
-     "value": 3.91
-    }
-   ]
-  },
-  "sofr_avg_30d": {
-   "source": "Federal Reserve Bank of New York (API)",
-   "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr-averages-and-index",
-   "obs": [
-    {
-     "date": "2026-11-27",
-     "value": 3.92666
-    },
-    {
-     "date": "2026-11-30",
-     "value": 3.93033
-    },
-    {
-     "date": "2026-12-01",
-     "value": 3.93302
-    },
-    {
-     "date": "2026-12-02",
-     "value": 3.93536
-    },
-    {
-     "date": "2026-12-03",
-     "value": 3.9367
-    },
-    {
-     "date": "2026-12-04",
-     "value": 3.93536
-    },
-    {
-     "date": "2026-12-07",
-     "value": 3.93468
-    },
-    {
-     "date": "2026-12-08",
-     "value": 3.93536
-    },
-    {
-     "date": "2026-12-09",
-     "value": 3.93603
-    },
-    {
-     "date": "2026-12-10",
-     "value": 3.93703
-    }
-   ]
-  },
-  "sofr_avg_90d": {
-   "source": "Federal Reserve Bank of New York (API)",
-   "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr-averages-and-index",
-   "obs": [
-    {
-     "date": "2026-11-27",
-     "value": 3.86324
-    },
-    {
-     "date": "2026-11-30",
-     "value": 3.874
-    },
-    {
-     "date": "2026-12-01",
-     "value": 3.87815
-    },
-    {
-     "date": "2026-12-02",
-     "value": 3.8823
-    },
-    {
-     "date": "2026-12-03",
-     "value": 3.886
-    },
-    {
-     "date": "2026-12-04",
-     "value": 3.88915
-    },
-    {
-     "date": "2026-12-07",
-     "value": 3.8979
-    },
-    {
-     "date": "2026-12-08",
-     "value": 3.90093
-    },
-    {
-     "date": "2026-12-09",
-     "value": 3.90396
-    },
-    {
-     "date": "2026-12-10",
-     "value": 3.90721
     }
    ]
   }
