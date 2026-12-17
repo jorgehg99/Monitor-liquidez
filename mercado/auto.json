@@ -1,20 +1,18 @@
 {
- "generated": "2026-12-17T18:24:17+00:00",
+ "generated": "2026-12-17T22:45:42+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
-  "NY Fed operaciones: ok (+9)",
+  "NY Fed operaciones: ok (+8)",
   "BCE €STR: ok (+15)",
   "BCE divisas: ok (+75)",
   "BCE balance semanal: ok (+45)",
   "FRED: ok (+210)",
   "FRED tipos oficiales de la Fed: ok (+15)",
   "IPC EE. UU.: ok (+32)",
-  "BCE tipos oficiales: ERROR TimeoutError: The read operation timed out",
+  "BCE tipos oficiales: ok (+45)",
   "BCE curva AAA: ok (+30)",
-  "  BCE MIR/M.NL.B.A2I.AM.R.A.2240.EUR.N: ERROR The read operation timed out",
-  "  BCE MIR/M.NL.B.L22.F.R.A.2240.EUR.N: ERROR The read operation timed out",
-  "BCE tipos bancarios y depósitos: ok (+0)",
-  "Eurostat: ok (+207)",
+  "BCE tipos bancarios y depósitos: ok (+30)",
+  "Eurostat: ok (+208)",
   "Banco de Portugal: ok (+58)",
   "  BdE loan_rate_nfc_es: columna 11 «dn_1ti2t0144 2806196 be_19_3.11 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. crédito total porcentaje mensual _ _»",
   "  BdE dep_rate_nfc_es: columna 8 «dn_1ti2t0029 989252 be_19_7.8 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. depósitos a plazo. tipo medio ponderado porcentaje me»",
@@ -90,10 +88,6 @@
    "source_url": "https://fred.stlouisfed.org/series/T10YIE",
    "obs": [
     {
-     "date": "2026-12-03",
-     "value": 2.13
-    },
-    {
      "date": "2026-12-04",
      "value": 2.11
     },
@@ -128,6 +122,10 @@
     {
      "date": "2026-12-16",
      "value": 2.09
+    },
+    {
+     "date": "2026-12-17",
+     "value": 2.13
     }
    ]
   },
@@ -1071,6 +1069,72 @@
     }
    ]
   },
+  "dep_rate_nl": {
+   "source": "BCE MIR (depósitos a plazo nuevos de empresas, hasta 1 año)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.NL.B.L22.F.R.A.2240.EUR.N",
+   "obs": [
+    {
+     "date": "2025-08",
+     "value": 1.81
+    },
+    {
+     "date": "2025-09",
+     "value": 1.81
+    },
+    {
+     "date": "2025-10",
+     "value": 1.82
+    },
+    {
+     "date": "2025-11",
+     "value": 1.84
+    },
+    {
+     "date": "2025-12",
+     "value": 1.83
+    },
+    {
+     "date": "2026-01",
+     "value": 1.87
+    },
+    {
+     "date": "2026-02",
+     "value": 1.87
+    },
+    {
+     "date": "2026-03",
+     "value": 1.94
+    },
+    {
+     "date": "2026-04",
+     "value": 1.97
+    },
+    {
+     "date": "2026-05",
+     "value": 2.0
+    },
+    {
+     "date": "2026-06",
+     "value": 2.19
+    },
+    {
+     "date": "2026-07",
+     "value": 2.21
+    },
+    {
+     "date": "2026-08",
+     "value": 2.25
+    },
+    {
+     "date": "2026-09",
+     "value": 2.4
+    },
+    {
+     "date": "2026-10",
+     "value": 2.48
+    }
+   ]
+  },
   "dep_rate_pt": {
    "source": "Banco de Portugal (BPstat)",
    "source_url": "https://bpstat.bportugal.pt/data/v1/domains/21/datasets/ec7b2a0f066656833f1013b3a2f9f189?lang=EN&series_ids=12519736",
@@ -1259,6 +1323,204 @@
     }
    ]
   },
+  "ecb_dfr": {
+   "source": "BCE (ECB Data Portal)",
+   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+   "obs": [
+    {
+     "date": "2023-05-10",
+     "value": 3.25
+    },
+    {
+     "date": "2023-06-21",
+     "value": 3.5
+    },
+    {
+     "date": "2023-08-02",
+     "value": 3.75
+    },
+    {
+     "date": "2023-09-20",
+     "value": 4.0
+    },
+    {
+     "date": "2024-06-12",
+     "value": 3.75
+    },
+    {
+     "date": "2024-09-18",
+     "value": 3.5
+    },
+    {
+     "date": "2024-10-23",
+     "value": 3.25
+    },
+    {
+     "date": "2024-12-18",
+     "value": 3.0
+    },
+    {
+     "date": "2025-02-05",
+     "value": 2.75
+    },
+    {
+     "date": "2025-03-12",
+     "value": 2.5
+    },
+    {
+     "date": "2025-04-23",
+     "value": 2.25
+    },
+    {
+     "date": "2025-06-11",
+     "value": 2.0
+    },
+    {
+     "date": "2026-06-17",
+     "value": 2.25
+    },
+    {
+     "date": "2026-09-16",
+     "value": 2.5
+    },
+    {
+     "date": "2026-12-23",
+     "value": 2.75
+    }
+   ]
+  },
+  "ecb_mlf": {
+   "source": "BCE (ECB Data Portal)",
+   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+   "obs": [
+    {
+     "date": "2023-05-10",
+     "value": 4.0
+    },
+    {
+     "date": "2023-06-21",
+     "value": 4.25
+    },
+    {
+     "date": "2023-08-02",
+     "value": 4.5
+    },
+    {
+     "date": "2023-09-20",
+     "value": 4.75
+    },
+    {
+     "date": "2024-06-12",
+     "value": 4.5
+    },
+    {
+     "date": "2024-09-18",
+     "value": 3.9
+    },
+    {
+     "date": "2024-10-23",
+     "value": 3.65
+    },
+    {
+     "date": "2024-12-18",
+     "value": 3.4
+    },
+    {
+     "date": "2025-02-05",
+     "value": 3.15
+    },
+    {
+     "date": "2025-03-12",
+     "value": 2.9
+    },
+    {
+     "date": "2025-04-23",
+     "value": 2.65
+    },
+    {
+     "date": "2025-06-11",
+     "value": 2.4
+    },
+    {
+     "date": "2026-06-17",
+     "value": 2.65
+    },
+    {
+     "date": "2026-09-16",
+     "value": 2.9
+    },
+    {
+     "date": "2026-12-23",
+     "value": 3.15
+    }
+   ]
+  },
+  "ecb_mro": {
+   "source": "BCE (ECB Data Portal)",
+   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+   "obs": [
+    {
+     "date": "2023-05-10",
+     "value": 3.75
+    },
+    {
+     "date": "2023-06-21",
+     "value": 4.0
+    },
+    {
+     "date": "2023-08-02",
+     "value": 4.25
+    },
+    {
+     "date": "2023-09-20",
+     "value": 4.5
+    },
+    {
+     "date": "2024-06-12",
+     "value": 4.25
+    },
+    {
+     "date": "2024-09-18",
+     "value": 3.65
+    },
+    {
+     "date": "2024-10-23",
+     "value": 3.4
+    },
+    {
+     "date": "2024-12-18",
+     "value": 3.15
+    },
+    {
+     "date": "2025-02-05",
+     "value": 2.9
+    },
+    {
+     "date": "2025-03-12",
+     "value": 2.65
+    },
+    {
+     "date": "2025-04-23",
+     "value": 2.4
+    },
+    {
+     "date": "2025-06-11",
+     "value": 2.15
+    },
+    {
+     "date": "2026-06-17",
+     "value": 2.4
+    },
+    {
+     "date": "2026-09-16",
+     "value": 2.65
+    },
+    {
+     "date": "2026-12-23",
+     "value": 2.9
+    }
+   ]
+  },
   "effr": {
    "source": "Federal Reserve Bank of New York (API)",
    "source_url": "https://www.newyorkfed.org/markets/reference-rates/effr",
@@ -1442,10 +1704,6 @@
    "source_url": "https://fred.stlouisfed.org/series/WALCL",
    "obs": [
     {
-     "date": "2026-10-07",
-     "value": 6747.56
-    },
-    {
      "date": "2026-10-14",
      "value": 6755.639
     },
@@ -1480,6 +1738,10 @@
     {
      "date": "2026-12-09",
      "value": 6743.107
+    },
+    {
+     "date": "2026-12-16",
+     "value": 6749.679
     }
    ]
   },
@@ -1822,10 +2084,6 @@
    "source_url": "https://fred.stlouisfed.org/series/IORB",
    "obs": [
     {
-     "date": "2026-12-13",
-     "value": 4.15
-    },
-    {
      "date": "2026-12-14",
      "value": 4.15
     },
@@ -1839,6 +2097,10 @@
     },
     {
      "date": "2026-12-17",
+     "value": 4.15
+    },
+    {
+     "date": "2026-12-18",
      "value": 4.15
     }
    ]
@@ -1902,6 +2164,72 @@
     {
      "date": "2026-10",
      "value": 3.831
+    }
+   ]
+  },
+  "loan_rate_nfc_nl": {
+   "source": "BCE MIR (préstamos nuevos a empresas, coste compuesto)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.NL.B.A2I.AM.R.A.2240.EUR.N",
+   "obs": [
+    {
+     "date": "2025-08",
+     "value": 3.06
+    },
+    {
+     "date": "2025-09",
+     "value": 3.01
+    },
+    {
+     "date": "2025-10",
+     "value": 2.97
+    },
+    {
+     "date": "2025-11",
+     "value": 2.92
+    },
+    {
+     "date": "2025-12",
+     "value": 3.11
+    },
+    {
+     "date": "2026-01",
+     "value": 3.11
+    },
+    {
+     "date": "2026-02",
+     "value": 3.17
+    },
+    {
+     "date": "2026-03",
+     "value": 3.06
+    },
+    {
+     "date": "2026-04",
+     "value": 3.04
+    },
+    {
+     "date": "2026-05",
+     "value": 3.17
+    },
+    {
+     "date": "2026-06",
+     "value": 3.29
+    },
+    {
+     "date": "2026-07",
+     "value": 3.04
+    },
+    {
+     "date": "2026-08",
+     "value": 2.97
+    },
+    {
+     "date": "2026-09",
+     "value": 3.12
+    },
+    {
+     "date": "2026-10",
+     "value": 3.19
     }
    ]
   },
@@ -2670,10 +2998,6 @@
    "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
    "obs": [
     {
-     "date": "2026-10-07",
-     "value": 3029.66
-    },
-    {
      "date": "2026-10-14",
      "value": 3022.14
     },
@@ -2708,6 +3032,10 @@
     {
      "date": "2026-12-09",
      "value": 2992.3
+    },
+    {
+     "date": "2026-12-16",
+     "value": 2995.71
     }
    ]
   },
@@ -2934,10 +3262,6 @@
    "source_url": "https://www.newyorkfed.org/markets/desk-operations/repo",
    "obs": [
     {
-     "date": "2026-12-11",
-     "value": 0.0
-    },
-    {
      "date": "2026-12-14",
      "value": 0.002
     },
@@ -2951,7 +3275,7 @@
     },
     {
      "date": "2026-12-17",
-     "value": 0.0
+     "value": 0.001
     }
    ]
   },
@@ -2959,10 +3283,6 @@
    "source": "FRED (DTB1YR)",
    "source_url": "https://fred.stlouisfed.org/series/DTB1YR",
    "obs": [
-    {
-     "date": "2026-12-02",
-     "value": 4.5
-    },
     {
      "date": "2026-12-03",
      "value": 4.49
@@ -2998,6 +3318,10 @@
     {
      "date": "2026-12-15",
      "value": 4.45
+    },
+    {
+     "date": "2026-12-16",
+     "value": 4.46
     }
    ]
   },
@@ -3005,10 +3329,6 @@
    "source": "FRED (DTB3)",
    "source_url": "https://fred.stlouisfed.org/series/DTB3",
    "obs": [
-    {
-     "date": "2026-12-02",
-     "value": 4.22
-    },
     {
      "date": "2026-12-03",
      "value": 4.22
@@ -3044,6 +3364,10 @@
     {
      "date": "2026-12-15",
      "value": 4.28
+    },
+    {
+     "date": "2026-12-16",
+     "value": 4.28
     }
    ]
   },
@@ -3051,10 +3375,6 @@
    "source": "FRED (DTB6)",
    "source_url": "https://fred.stlouisfed.org/series/DTB6",
    "obs": [
-    {
-     "date": "2026-12-02",
-     "value": 4.38
-    },
     {
      "date": "2026-12-03",
      "value": 4.37
@@ -3090,6 +3410,10 @@
     {
      "date": "2026-12-15",
      "value": 4.43
+    },
+    {
+     "date": "2026-12-16",
+     "value": 4.43
     }
    ]
   },
@@ -3097,10 +3421,6 @@
    "source": "FRED (WTREGEN)",
    "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
    "obs": [
-    {
-     "date": "2026-10-07",
-     "value": 880.253
-    },
     {
      "date": "2026-10-14",
      "value": 883.373
@@ -3136,6 +3456,10 @@
     {
      "date": "2026-12-09",
      "value": 867.519
+    },
+    {
+     "date": "2026-12-16",
+     "value": 849.676
     }
    ]
   },
@@ -3202,6 +3526,10 @@
     {
      "date": "2026-10",
      "value": 4.0
+    },
+    {
+     "date": "2026-11",
+     "value": 4.2
     }
    ]
   },
@@ -3474,10 +3802,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "obs": [
     {
-     "date": "2026-12-02",
-     "value": 5.07
-    },
-    {
      "date": "2026-12-03",
      "value": 5.08
     },
@@ -3512,6 +3836,10 @@
     {
      "date": "2026-12-15",
      "value": 4.84
+    },
+    {
+     "date": "2026-12-16",
+     "value": 4.9
     }
    ]
   },
@@ -3586,10 +3914,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DGS2",
    "obs": [
     {
-     "date": "2026-12-02",
-     "value": 4.86
-    },
-    {
      "date": "2026-12-03",
      "value": 4.86
     },
@@ -3624,204 +3948,10 @@
     {
      "date": "2026-12-15",
      "value": 4.67
-    }
-   ]
-  },
-  "ecb_dfr": {
-   "source": "BCE (ECB Data Portal)",
-   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
-   "obs": [
-    {
-     "date": "2023-03-22",
-     "value": 3.0
     },
     {
-     "date": "2023-05-10",
-     "value": 3.25
-    },
-    {
-     "date": "2023-06-21",
-     "value": 3.5
-    },
-    {
-     "date": "2023-08-02",
-     "value": 3.75
-    },
-    {
-     "date": "2023-09-20",
-     "value": 4.0
-    },
-    {
-     "date": "2024-06-12",
-     "value": 3.75
-    },
-    {
-     "date": "2024-09-18",
-     "value": 3.5
-    },
-    {
-     "date": "2024-10-23",
-     "value": 3.25
-    },
-    {
-     "date": "2024-12-18",
-     "value": 3.0
-    },
-    {
-     "date": "2025-02-05",
-     "value": 2.75
-    },
-    {
-     "date": "2025-03-12",
-     "value": 2.5
-    },
-    {
-     "date": "2025-04-23",
-     "value": 2.25
-    },
-    {
-     "date": "2025-06-11",
-     "value": 2.0
-    },
-    {
-     "date": "2026-06-17",
-     "value": 2.25
-    },
-    {
-     "date": "2026-09-16",
-     "value": 2.5
-    }
-   ]
-  },
-  "ecb_mlf": {
-   "source": "BCE (ECB Data Portal)",
-   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
-   "obs": [
-    {
-     "date": "2023-03-22",
-     "value": 3.75
-    },
-    {
-     "date": "2023-05-10",
-     "value": 4.0
-    },
-    {
-     "date": "2023-06-21",
-     "value": 4.25
-    },
-    {
-     "date": "2023-08-02",
-     "value": 4.5
-    },
-    {
-     "date": "2023-09-20",
-     "value": 4.75
-    },
-    {
-     "date": "2024-06-12",
-     "value": 4.5
-    },
-    {
-     "date": "2024-09-18",
-     "value": 3.9
-    },
-    {
-     "date": "2024-10-23",
-     "value": 3.65
-    },
-    {
-     "date": "2024-12-18",
-     "value": 3.4
-    },
-    {
-     "date": "2025-02-05",
-     "value": 3.15
-    },
-    {
-     "date": "2025-03-12",
-     "value": 2.9
-    },
-    {
-     "date": "2025-04-23",
-     "value": 2.65
-    },
-    {
-     "date": "2025-06-11",
-     "value": 2.4
-    },
-    {
-     "date": "2026-06-17",
-     "value": 2.65
-    },
-    {
-     "date": "2026-09-16",
-     "value": 2.9
-    }
-   ]
-  },
-  "ecb_mro": {
-   "source": "BCE (ECB Data Portal)",
-   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
-   "obs": [
-    {
-     "date": "2023-03-22",
-     "value": 3.5
-    },
-    {
-     "date": "2023-05-10",
-     "value": 3.75
-    },
-    {
-     "date": "2023-06-21",
-     "value": 4.0
-    },
-    {
-     "date": "2023-08-02",
-     "value": 4.25
-    },
-    {
-     "date": "2023-09-20",
-     "value": 4.5
-    },
-    {
-     "date": "2024-06-12",
-     "value": 4.25
-    },
-    {
-     "date": "2024-09-18",
-     "value": 3.65
-    },
-    {
-     "date": "2024-10-23",
-     "value": 3.4
-    },
-    {
-     "date": "2024-12-18",
-     "value": 3.15
-    },
-    {
-     "date": "2025-02-05",
-     "value": 2.9
-    },
-    {
-     "date": "2025-03-12",
-     "value": 2.65
-    },
-    {
-     "date": "2025-04-23",
-     "value": 2.4
-    },
-    {
-     "date": "2025-06-11",
-     "value": 2.15
-    },
-    {
-     "date": "2026-06-17",
-     "value": 2.4
-    },
-    {
-     "date": "2026-09-16",
-     "value": 2.65
+     "date": "2026-12-16",
+     "value": 4.71
     }
    ]
   }
