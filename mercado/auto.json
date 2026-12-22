@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:59:54+00:00",
+ "generated": "2026-12-22T03:31:53+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
@@ -10,25 +10,22 @@
   "FRED tipos oficiales de la Fed: ok (+15)",
   "IPC EE. UU.: ok (+32)",
   "BCE tipos oficiales: ok (+45)",
-  "BCE curva AAA: ok (+30)",
-  "BCE tipos bancarios y depósitos: ok (+30)",
+  "BCE curva AAA: ERROR TimeoutError: The read operation timed out",
+  "  BCE MIR/M.NL.B.A2I.AM.R.A.2240.EUR.N: ERROR The read operation timed out",
+  "BCE tipos bancarios y depósitos: ok (+15)",
   "Eurostat: ok (+208)",
   "Banco de Portugal: ok (+58)",
   "  BdE loan_rate_nfc_es: columna 11 «dn_1ti2t0144 2806196 be_19_3.11 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. crédito total porcentaje mensual _ _»",
   "  BdE dep_rate_nfc_es: columna 8 «dn_1ti2t0029 989252 be_19_7.8 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. depósitos a plazo. tipo medio ponderado porcentaje me»",
   "  BdE dep_rate_hh_es: columna 2 «dn_1ti2t0024 989250 be_19_7.2 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. hogares e isflsh. depósitos a plazo. tipo medio ponderado »",
   "Banco de España: ok (+42)",
-  "Bank of England: ok (+27)"
+  "Bank of England: ok (+25)"
  ],
  "series": {
   "boe_bank_rate": {
    "source": "Bank of England (base de datos)",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
-    {
-     "date": "2026-12-01",
-     "value": 4.0
-    },
     {
      "date": "2026-12-02",
      "value": 4.0
@@ -2167,72 +2164,6 @@
     }
    ]
   },
-  "loan_rate_nfc_nl": {
-   "source": "BCE MIR (préstamos nuevos a empresas, coste compuesto)",
-   "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.NL.B.A2I.AM.R.A.2240.EUR.N",
-   "obs": [
-    {
-     "date": "2025-08",
-     "value": 3.06
-    },
-    {
-     "date": "2025-09",
-     "value": 3.01
-    },
-    {
-     "date": "2025-10",
-     "value": 2.97
-    },
-    {
-     "date": "2025-11",
-     "value": 2.92
-    },
-    {
-     "date": "2025-12",
-     "value": 3.11
-    },
-    {
-     "date": "2026-01",
-     "value": 3.11
-    },
-    {
-     "date": "2026-02",
-     "value": 3.17
-    },
-    {
-     "date": "2026-03",
-     "value": 3.06
-    },
-    {
-     "date": "2026-04",
-     "value": 3.04
-    },
-    {
-     "date": "2026-05",
-     "value": 3.17
-    },
-    {
-     "date": "2026-06",
-     "value": 3.29
-    },
-    {
-     "date": "2026-07",
-     "value": 3.04
-    },
-    {
-     "date": "2026-08",
-     "value": 2.97
-    },
-    {
-     "date": "2026-09",
-     "value": 3.12
-    },
-    {
-     "date": "2026-10",
-     "value": 3.19
-    }
-   ]
-  },
   "loan_rate_nfc_pt": {
    "source": "Banco de Portugal (BPstat)",
    "source_url": "https://bpstat.bportugal.pt/data/v1/domains/21/datasets/9ab0b6dd481ff9d0a79aeca89363b9ec?lang=EN&series_ids=12533748",
@@ -3204,10 +3135,6 @@
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
     {
-     "date": "2026-12-01",
-     "value": 3.9854
-    },
-    {
      "date": "2026-12-02",
      "value": 3.9859
     },
@@ -3731,6 +3658,98 @@
     }
    ]
   },
+  "y10_us": {
+   "source": "FRED (DGS10)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "obs": [
+    {
+     "date": "2026-12-07",
+     "value": 5.01
+    },
+    {
+     "date": "2026-12-08",
+     "value": 5.01
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.92
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.93
+    },
+    {
+     "date": "2026-12-11",
+     "value": 4.88
+    },
+    {
+     "date": "2026-12-14",
+     "value": 4.86
+    },
+    {
+     "date": "2026-12-15",
+     "value": 4.84
+    },
+    {
+     "date": "2026-12-16",
+     "value": 4.9
+    },
+    {
+     "date": "2026-12-17",
+     "value": 4.99
+    },
+    {
+     "date": "2026-12-18",
+     "value": 4.98
+    }
+   ]
+  },
+  "y2_us": {
+   "source": "FRED (DGS2)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "obs": [
+    {
+     "date": "2026-12-07",
+     "value": 4.79
+    },
+    {
+     "date": "2026-12-08",
+     "value": 4.83
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.78
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.78
+    },
+    {
+     "date": "2026-12-11",
+     "value": 4.74
+    },
+    {
+     "date": "2026-12-14",
+     "value": 4.72
+    },
+    {
+     "date": "2026-12-15",
+     "value": 4.67
+    },
+    {
+     "date": "2026-12-16",
+     "value": 4.71
+    },
+    {
+     "date": "2026-12-17",
+     "value": 4.81
+    },
+    {
+     "date": "2026-12-18",
+     "value": 4.81
+    }
+   ]
+  },
   "y10_eur_aaa": {
    "source": "BCE, curva de bonos AAA de la zona euro (rendimiento cupón cero)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
@@ -3797,52 +3816,6 @@
     }
    ]
   },
-  "y10_us": {
-   "source": "FRED (DGS10)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "obs": [
-    {
-     "date": "2026-12-07",
-     "value": 5.01
-    },
-    {
-     "date": "2026-12-08",
-     "value": 5.01
-    },
-    {
-     "date": "2026-12-09",
-     "value": 4.92
-    },
-    {
-     "date": "2026-12-10",
-     "value": 4.93
-    },
-    {
-     "date": "2026-12-11",
-     "value": 4.88
-    },
-    {
-     "date": "2026-12-14",
-     "value": 4.86
-    },
-    {
-     "date": "2026-12-15",
-     "value": 4.84
-    },
-    {
-     "date": "2026-12-16",
-     "value": 4.9
-    },
-    {
-     "date": "2026-12-17",
-     "value": 4.99
-    },
-    {
-     "date": "2026-12-18",
-     "value": 4.98
-    }
-   ]
-  },
   "y2_eur_aaa": {
    "source": "BCE, curva de bonos AAA de la zona euro (rendimiento cupón cero)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
@@ -3906,52 +3879,6 @@
     {
      "date": "2026-12-18",
      "value": 2.969
-    }
-   ]
-  },
-  "y2_us": {
-   "source": "FRED (DGS2)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "obs": [
-    {
-     "date": "2026-12-07",
-     "value": 4.79
-    },
-    {
-     "date": "2026-12-08",
-     "value": 4.83
-    },
-    {
-     "date": "2026-12-09",
-     "value": 4.78
-    },
-    {
-     "date": "2026-12-10",
-     "value": 4.78
-    },
-    {
-     "date": "2026-12-11",
-     "value": 4.74
-    },
-    {
-     "date": "2026-12-14",
-     "value": 4.72
-    },
-    {
-     "date": "2026-12-15",
-     "value": 4.67
-    },
-    {
-     "date": "2026-12-16",
-     "value": 4.71
-    },
-    {
-     "date": "2026-12-17",
-     "value": 4.81
-    },
-    {
-     "date": "2026-12-18",
-     "value": 4.81
     }
    ]
   }
