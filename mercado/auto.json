@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:16:26+00:00",
+ "generated": "2026-12-24T02:56:37+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
@@ -18,17 +18,13 @@
   "  BdE dep_rate_nfc_es: columna 8 «dn_1ti2t0029 989252 be_19_7.8 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. depósitos a plazo. tipo medio ponderado porcentaje me»",
   "  BdE dep_rate_hh_es: columna 2 «dn_1ti2t0024 989250 be_19_7.2 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. hogares e isflsh. depósitos a plazo. tipo medio ponderado »",
   "Banco de España: ok (+42)",
-  "Bank of England: ok (+27)"
+  "Bank of England: ok (+25)"
  ],
  "series": {
   "boe_bank_rate": {
    "source": "Bank of England (base de datos)",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
-    {
-     "date": "2026-12-03",
-     "value": 4.0
-    },
     {
      "date": "2026-12-04",
      "value": 4.0
@@ -88,10 +84,6 @@
    "source_url": "https://fred.stlouisfed.org/series/T10YIE",
    "obs": [
     {
-     "date": "2026-12-09",
-     "value": 2.11
-    },
-    {
      "date": "2026-12-10",
      "value": 2.13
     },
@@ -126,6 +118,10 @@
     {
      "date": "2026-12-22",
      "value": 2.16
+    },
+    {
+     "date": "2026-12-23",
+     "value": 2.17
     }
    ]
   },
@@ -2084,23 +2080,23 @@
    "source_url": "https://fred.stlouisfed.org/series/IORB",
    "obs": [
     {
-     "date": "2026-12-19",
+     "date": "2026-12-24",
      "value": 4.15
     },
     {
-     "date": "2026-12-20",
+     "date": "2026-12-25",
      "value": 4.15
     },
     {
-     "date": "2026-12-21",
+     "date": "2026-12-26",
      "value": 4.15
     },
     {
-     "date": "2026-12-22",
+     "date": "2026-12-27",
      "value": 4.15
     },
     {
-     "date": "2026-12-23",
+     "date": "2026-12-28",
      "value": 4.15
     }
    ]
@@ -3204,10 +3200,6 @@
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
    "obs": [
     {
-     "date": "2026-12-03",
-     "value": 3.986
-    },
-    {
      "date": "2026-12-04",
      "value": 3.9865
     },
@@ -3284,10 +3276,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DTB1YR",
    "obs": [
     {
-     "date": "2026-12-08",
-     "value": 4.48
-    },
-    {
      "date": "2026-12-09",
      "value": 4.48
     },
@@ -3322,6 +3310,10 @@
     {
      "date": "2026-12-21",
      "value": 4.53
+    },
+    {
+     "date": "2026-12-22",
+     "value": 4.52
     }
    ]
   },
@@ -3329,10 +3321,6 @@
    "source": "FRED (DTB3)",
    "source_url": "https://fred.stlouisfed.org/series/DTB3",
    "obs": [
-    {
-     "date": "2026-12-08",
-     "value": 4.26
-    },
     {
      "date": "2026-12-09",
      "value": 4.26
@@ -3368,6 +3356,10 @@
     {
      "date": "2026-12-21",
      "value": 4.34
+    },
+    {
+     "date": "2026-12-22",
+     "value": 4.34
     }
    ]
   },
@@ -3375,10 +3367,6 @@
    "source": "FRED (DTB6)",
    "source_url": "https://fred.stlouisfed.org/series/DTB6",
    "obs": [
-    {
-     "date": "2026-12-08",
-     "value": 4.39
-    },
     {
      "date": "2026-12-09",
      "value": 4.4
@@ -3414,6 +3402,10 @@
     {
      "date": "2026-12-21",
      "value": 4.5
+    },
+    {
+     "date": "2026-12-22",
+     "value": 4.49
     }
    ]
   },
@@ -3802,10 +3794,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "obs": [
     {
-     "date": "2026-12-08",
-     "value": 5.01
-    },
-    {
      "date": "2026-12-09",
      "value": 4.92
     },
@@ -3839,6 +3827,10 @@
     },
     {
      "date": "2026-12-21",
+     "value": 5.02
+    },
+    {
+     "date": "2026-12-22",
      "value": 5.02
     }
    ]
@@ -3914,10 +3906,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DGS2",
    "obs": [
     {
-     "date": "2026-12-08",
-     "value": 4.83
-    },
-    {
      "date": "2026-12-09",
      "value": 4.78
     },
@@ -3952,6 +3940,10 @@
     {
      "date": "2026-12-21",
      "value": 4.86
+    },
+    {
+     "date": "2026-12-22",
+     "value": 4.85
     }
    ]
   }
