@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:48:27+00:00",
+ "generated": "2026-12-25T13:36:03+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
@@ -10,14 +10,9 @@
   "FRED tipos oficiales de la Fed: ok (+15)",
   "IPC EE. UU.: ok (+32)",
   "BCE tipos oficiales: ok (+45)",
-  "BCE curva AAA: ERROR TimeoutError: The read operation timed out",
-  "  BCE MIR/M.NL.B.A2I.AM.R.A.2240.EUR.N: ERROR The read operation timed out",
-  "  BCE MIR/M.NL.B.L22.F.R.A.2240.EUR.N: ERROR The read operation timed out",
-  "BCE tipos bancarios y depósitos: ok (+0)",
-  "  Eurostat cpi_ea: ERROR HTTP Error 500: Internal Server Error",
-  "  Eurostat cpi_nl: ERROR HTTP Error 500: Internal Server Error",
-  "  Eurostat core_de: ERROR HTTP Error 500: Internal Server Error",
-  "Eurostat: ok (+160)",
+  "BCE curva AAA: ok (+30)",
+  "BCE tipos bancarios y depósitos: ok (+30)",
+  "Eurostat: ok (+208)",
   "Banco de Portugal: ok (+58)",
   "  BdE loan_rate_nfc_es: columna 11 «dn_1ti2t0144 2806196 be_19_3.11 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. crédito total porcentaje mensual _ _»",
   "  BdE dep_rate_nfc_es: columna 8 «dn_1ti2t0029 989252 be_19_7.8 tipos de interés. nuevas operaciones. entidades de crédito y efc. tedr. snf. depósitos a plazo. tipo medio ponderado porcentaje me»",
@@ -173,6 +168,76 @@
     {
      "date": "2026-12-22",
      "value": 93.05
+    }
+   ]
+  },
+  "core_de": {
+   "source": "Eurostat (IPCA)",
+   "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=DE&unit=RCH_A&coicop18=TOT_X_NRG_FOOD&lang=EN",
+   "obs": [
+    {
+     "date": "2025-08",
+     "value": 2.4
+    },
+    {
+     "date": "2025-09",
+     "value": 2.6
+    },
+    {
+     "date": "2025-10",
+     "value": 2.7
+    },
+    {
+     "date": "2025-11",
+     "value": 3.0
+    },
+    {
+     "date": "2025-12",
+     "value": 2.5
+    },
+    {
+     "date": "2026-01",
+     "value": 2.4
+    },
+    {
+     "date": "2026-02",
+     "value": 2.5
+    },
+    {
+     "date": "2026-03",
+     "value": 2.5
+    },
+    {
+     "date": "2026-04",
+     "value": 2.3
+    },
+    {
+     "date": "2026-05",
+     "value": 2.6
+    },
+    {
+     "date": "2026-06",
+     "value": 2.5
+    },
+    {
+     "date": "2026-07",
+     "value": 2.6
+    },
+    {
+     "date": "2026-08",
+     "value": 2.6
+    },
+    {
+     "date": "2026-09",
+     "value": 2.5
+    },
+    {
+     "date": "2026-10",
+     "value": 2.3
+    },
+    {
+     "date": "2026-11",
+     "value": 2.3
     }
    ]
   },
@@ -526,6 +591,76 @@
     }
    ]
   },
+  "cpi_ea": {
+   "source": "Eurostat (IPCA)",
+   "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EA&unit=RCH_A&coicop18=TOTAL&lang=EN",
+   "obs": [
+    {
+     "date": "2025-08",
+     "value": 2.0
+    },
+    {
+     "date": "2025-09",
+     "value": 2.2
+    },
+    {
+     "date": "2025-10",
+     "value": 2.1
+    },
+    {
+     "date": "2025-11",
+     "value": 2.1
+    },
+    {
+     "date": "2025-12",
+     "value": 2.0
+    },
+    {
+     "date": "2026-01",
+     "value": 1.7
+    },
+    {
+     "date": "2026-02",
+     "value": 1.9
+    },
+    {
+     "date": "2026-03",
+     "value": 2.6
+    },
+    {
+     "date": "2026-04",
+     "value": 3.0
+    },
+    {
+     "date": "2026-05",
+     "value": 3.2
+    },
+    {
+     "date": "2026-06",
+     "value": 2.8
+    },
+    {
+     "date": "2026-07",
+     "value": 2.9
+    },
+    {
+     "date": "2026-08",
+     "value": 3.2
+    },
+    {
+     "date": "2026-09",
+     "value": 3.8
+    },
+    {
+     "date": "2026-10",
+     "value": 4.0
+    },
+    {
+     "date": "2026-11",
+     "value": 3.7
+    }
+   ]
+  },
   "cpi_fr": {
    "source": "Eurostat (IPCA)",
    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=FR&unit=RCH_A&coicop18=TOTAL&lang=EN",
@@ -593,6 +728,76 @@
     {
      "date": "2026-11",
      "value": 3.1
+    }
+   ]
+  },
+  "cpi_nl": {
+   "source": "Eurostat (IPCA)",
+   "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=NL&unit=RCH_A&coicop18=TOTAL&lang=EN",
+   "obs": [
+    {
+     "date": "2025-08",
+     "value": 2.4
+    },
+    {
+     "date": "2025-09",
+     "value": 3.0
+    },
+    {
+     "date": "2025-10",
+     "value": 3.0
+    },
+    {
+     "date": "2025-11",
+     "value": 2.6
+    },
+    {
+     "date": "2025-12",
+     "value": 2.7
+    },
+    {
+     "date": "2026-01",
+     "value": 2.2
+    },
+    {
+     "date": "2026-02",
+     "value": 2.3
+    },
+    {
+     "date": "2026-03",
+     "value": 2.6
+    },
+    {
+     "date": "2026-04",
+     "value": 2.5
+    },
+    {
+     "date": "2026-05",
+     "value": 3.4
+    },
+    {
+     "date": "2026-06",
+     "value": 2.5
+    },
+    {
+     "date": "2026-07",
+     "value": 3.0
+    },
+    {
+     "date": "2026-08",
+     "value": 2.8
+    },
+    {
+     "date": "2026-09",
+     "value": 3.0
+    },
+    {
+     "date": "2026-10",
+     "value": 3.3
+    },
+    {
+     "date": "2026-11",
+     "value": 2.9
     }
    ]
   },
@@ -857,6 +1062,72 @@
     {
      "date": "2026-10",
      "value": 2.326
+    }
+   ]
+  },
+  "dep_rate_nl": {
+   "source": "BCE MIR (depósitos a plazo nuevos de empresas, hasta 1 año)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.NL.B.L22.F.R.A.2240.EUR.N",
+   "obs": [
+    {
+     "date": "2025-08",
+     "value": 1.81
+    },
+    {
+     "date": "2025-09",
+     "value": 1.81
+    },
+    {
+     "date": "2025-10",
+     "value": 1.82
+    },
+    {
+     "date": "2025-11",
+     "value": 1.84
+    },
+    {
+     "date": "2025-12",
+     "value": 1.83
+    },
+    {
+     "date": "2026-01",
+     "value": 1.87
+    },
+    {
+     "date": "2026-02",
+     "value": 1.87
+    },
+    {
+     "date": "2026-03",
+     "value": 1.94
+    },
+    {
+     "date": "2026-04",
+     "value": 1.97
+    },
+    {
+     "date": "2026-05",
+     "value": 2.0
+    },
+    {
+     "date": "2026-06",
+     "value": 2.19
+    },
+    {
+     "date": "2026-07",
+     "value": 2.21
+    },
+    {
+     "date": "2026-08",
+     "value": 2.25
+    },
+    {
+     "date": "2026-09",
+     "value": 2.4
+    },
+    {
+     "date": "2026-10",
+     "value": 2.48
     }
    ]
   },
@@ -1475,10 +1746,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARL",
    "obs": [
     {
-     "date": "2026-12-20",
-     "value": 4.0
-    },
-    {
      "date": "2026-12-21",
      "value": 4.0
     },
@@ -1492,6 +1759,10 @@
     },
     {
      "date": "2026-12-24",
+     "value": 4.0
+    },
+    {
+     "date": "2026-12-25",
      "value": 4.0
     }
    ]
@@ -1501,10 +1772,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "obs": [
     {
-     "date": "2026-12-20",
-     "value": 4.25
-    },
-    {
      "date": "2026-12-21",
      "value": 4.25
     },
@@ -1518,6 +1785,10 @@
     },
     {
      "date": "2026-12-24",
+     "value": 4.25
+    },
+    {
+     "date": "2026-12-25",
      "value": 4.25
     }
    ]
@@ -1889,6 +2160,72 @@
     {
      "date": "2026-10",
      "value": 3.831
+    }
+   ]
+  },
+  "loan_rate_nfc_nl": {
+   "source": "BCE MIR (préstamos nuevos a empresas, coste compuesto)",
+   "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.NL.B.A2I.AM.R.A.2240.EUR.N",
+   "obs": [
+    {
+     "date": "2025-08",
+     "value": 3.06
+    },
+    {
+     "date": "2025-09",
+     "value": 3.01
+    },
+    {
+     "date": "2025-10",
+     "value": 2.97
+    },
+    {
+     "date": "2025-11",
+     "value": 2.92
+    },
+    {
+     "date": "2025-12",
+     "value": 3.11
+    },
+    {
+     "date": "2026-01",
+     "value": 3.11
+    },
+    {
+     "date": "2026-02",
+     "value": 3.17
+    },
+    {
+     "date": "2026-03",
+     "value": 3.06
+    },
+    {
+     "date": "2026-04",
+     "value": 3.04
+    },
+    {
+     "date": "2026-05",
+     "value": 3.17
+    },
+    {
+     "date": "2026-06",
+     "value": 3.29
+    },
+    {
+     "date": "2026-07",
+     "value": 3.04
+    },
+    {
+     "date": "2026-08",
+     "value": 2.97
+    },
+    {
+     "date": "2026-09",
+     "value": 3.12
+    },
+    {
+     "date": "2026-10",
+     "value": 3.19
     }
    ]
   },
@@ -3386,98 +3723,6 @@
     }
    ]
   },
-  "y10_us": {
-   "source": "FRED (DGS10)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "obs": [
-    {
-     "date": "2026-12-09",
-     "value": 4.92
-    },
-    {
-     "date": "2026-12-10",
-     "value": 4.93
-    },
-    {
-     "date": "2026-12-11",
-     "value": 4.88
-    },
-    {
-     "date": "2026-12-14",
-     "value": 4.86
-    },
-    {
-     "date": "2026-12-15",
-     "value": 4.84
-    },
-    {
-     "date": "2026-12-16",
-     "value": 4.9
-    },
-    {
-     "date": "2026-12-17",
-     "value": 4.99
-    },
-    {
-     "date": "2026-12-18",
-     "value": 4.98
-    },
-    {
-     "date": "2026-12-21",
-     "value": 5.02
-    },
-    {
-     "date": "2026-12-22",
-     "value": 5.02
-    }
-   ]
-  },
-  "y2_us": {
-   "source": "FRED (DGS2)",
-   "source_url": "https://fred.stlouisfed.org/series/DGS2",
-   "obs": [
-    {
-     "date": "2026-12-09",
-     "value": 4.78
-    },
-    {
-     "date": "2026-12-10",
-     "value": 4.78
-    },
-    {
-     "date": "2026-12-11",
-     "value": 4.74
-    },
-    {
-     "date": "2026-12-14",
-     "value": 4.72
-    },
-    {
-     "date": "2026-12-15",
-     "value": 4.67
-    },
-    {
-     "date": "2026-12-16",
-     "value": 4.71
-    },
-    {
-     "date": "2026-12-17",
-     "value": 4.81
-    },
-    {
-     "date": "2026-12-18",
-     "value": 4.81
-    },
-    {
-     "date": "2026-12-21",
-     "value": 4.86
-    },
-    {
-     "date": "2026-12-22",
-     "value": 4.85
-    }
-   ]
-  },
   "y10_eur_aaa": {
    "source": "BCE, curva de bonos AAA de la zona euro (rendimiento cupón cero)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
@@ -3544,6 +3789,52 @@
     }
    ]
   },
+  "y10_us": {
+   "source": "FRED (DGS10)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "obs": [
+    {
+     "date": "2026-12-09",
+     "value": 4.92
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.93
+    },
+    {
+     "date": "2026-12-11",
+     "value": 4.88
+    },
+    {
+     "date": "2026-12-14",
+     "value": 4.86
+    },
+    {
+     "date": "2026-12-15",
+     "value": 4.84
+    },
+    {
+     "date": "2026-12-16",
+     "value": 4.9
+    },
+    {
+     "date": "2026-12-17",
+     "value": 4.99
+    },
+    {
+     "date": "2026-12-18",
+     "value": 4.98
+    },
+    {
+     "date": "2026-12-21",
+     "value": 5.02
+    },
+    {
+     "date": "2026-12-22",
+     "value": 5.02
+    }
+   ]
+  },
   "y2_eur_aaa": {
    "source": "BCE, curva de bonos AAA de la zona euro (rendimiento cupón cero)",
    "source_url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
@@ -3607,6 +3898,52 @@
     {
      "date": "2026-12-23",
      "value": 3.027
+    }
+   ]
+  },
+  "y2_us": {
+   "source": "FRED (DGS2)",
+   "source_url": "https://fred.stlouisfed.org/series/DGS2",
+   "obs": [
+    {
+     "date": "2026-12-09",
+     "value": 4.78
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.78
+    },
+    {
+     "date": "2026-12-11",
+     "value": 4.74
+    },
+    {
+     "date": "2026-12-14",
+     "value": 4.72
+    },
+    {
+     "date": "2026-12-15",
+     "value": 4.67
+    },
+    {
+     "date": "2026-12-16",
+     "value": 4.71
+    },
+    {
+     "date": "2026-12-17",
+     "value": 4.81
+    },
+    {
+     "date": "2026-12-18",
+     "value": 4.81
+    },
+    {
+     "date": "2026-12-21",
+     "value": 4.86
+    },
+    {
+     "date": "2026-12-22",
+     "value": 4.85
     }
    ]
   }
