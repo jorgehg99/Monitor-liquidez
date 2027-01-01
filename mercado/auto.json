@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T03:09:50+00:00",
+ "generated": "2027-01-01T14:52:36+00:00",
  "log": [
   "NY Fed tipos: ok (+40)",
   "NY Fed operaciones: ok (+8)",
@@ -1726,10 +1726,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARL",
    "obs": [
     {
-     "date": "2026-12-27",
-     "value": 4.0
-    },
-    {
      "date": "2026-12-28",
      "value": 4.0
     },
@@ -1743,6 +1739,10 @@
     },
     {
      "date": "2026-12-31",
+     "value": 4.0
+    },
+    {
+     "date": "2027-01-01",
      "value": 4.0
     }
    ]
@@ -1752,10 +1752,6 @@
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "obs": [
     {
-     "date": "2026-12-27",
-     "value": 4.25
-    },
-    {
      "date": "2026-12-28",
      "value": 4.25
     },
@@ -1769,6 +1765,10 @@
     },
     {
      "date": "2026-12-31",
+     "value": 4.25
+    },
+    {
+     "date": "2027-01-01",
      "value": 4.25
     }
    ]
